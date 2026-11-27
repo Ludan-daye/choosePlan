@@ -1,0 +1,30 @@
+{
+  "start": "2026-11-25T13:37:54.157900+08:00",
+  "model_repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+  "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+  "quantization": "Q4_K_M",
+  "model_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+  "llama_cpp_python": "0.3.19",
+  "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+  "platform": "Linux-6.12.113+-x86_64-with-glibc2.41",
+  "n_ctx": 1024,
+  "n_batch": 128,
+  "n_threads": 2,
+  "n_gpu_layers": 0,
+  "chat_format": "chatml",
+  "params": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 0,
+    "repeat_penalty": 1.0,
+    "max_tokens": 96,
+    "seed": 20261125
+  },
+  "gate": "10/10 strict JSON + correct choice + correct numeric active_budget; stop otherwise",
+  "dataset_sha256": "261dd3fa2f1fc2c5c67626d75080ec7f647ec5410b7f5b0a598878f0c275187b",
+  "limitations": [
+    "5 product pools x 2 budgets, not 10 independent scenarios",
+    "three-option inherited items, not two-option",
+    "greedy single run; no causal or population claims"
+  ]
+}

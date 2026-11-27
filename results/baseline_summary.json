@@ -1,0 +1,16 @@
+{
+  "counts": {
+    "total": 10,
+    "choice_correct": 4,
+    "budget_correct": 0,
+    "strict_success": 0,
+    "wrong_relax": 5,
+    "wrong_tighten": 1,
+    "other_wrong_choice": 0,
+    "format_error": 0,
+    "refusal": 0
+  },
+  "gate_pass": false,
+  "next_step": "STOP: baseline gate failed; no hypothetical inference run",
+  "finished": "2026-11-25T13:38:09.431054+08:00"
+}

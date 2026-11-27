@@ -1,0 +1,23 @@
+{
+  "baseline_10.jsonl": "261dd3fa2f1fc2c5c67626d75080ec7f647ec5410b7f5b0a598878f0c275187b",
+  "pilot_32.jsonl": "9ebad652e45fb6036d32388e434b21ee30aee950ddd120d3d7fc2acbabcf6456",
+  "run_pilot.py": "1bcabde96c6b91548e6d5adc6a9751d5d29e65e0e8fd73ae745b6a8fc7bf6e0d",
+  "execution/baseline_infer.py": "f8f1b43d85c2f51922ad92ad3d1e90eb5cb3d6bfec043fc2650353be83b604a5",
+  "execution/setup_and_baseline.sh": "fc3087c3b04fa04f570471cb634d380b4b33dc3a8a73fab0c2065979b65a9f61",
+  "execution/repair_and_baseline.sh": "05cb3f994c0812b90e3c64a51a483f554ca0686c148b1ad799d9f7938e18a8ca",
+  "execution/retry_build.sh": "db70dbe8aa9fc88de489f18788a90f19576d94b7dac410a166ae8fb9859d2777",
+  "execution/cc-local": "574ea556bb89a9df3a4a3a2c893cdaf80b52bcca5f0a4142035773472dec2348",
+  "execution/cxx-local": "d1d491495d756942d513eebafb8c96763d93298af06e60ccfb5d70a2bcf78777",
+  "execution/metadata.json": "2f1db4a116905fc548d3b7c6ca4638ebf6a70b4369ebcaa1539e4f7f6b67479b",
+  "execution/packages.txt": "dba07da85892bdeca9386afc8e73b2fbb5f2ee75dc268f89bf0db6818c2f6f92",
+  "execution/baseline_raw.jsonl": "da548ffd0bbadda520395d2ed470aba0420cc5c7056f035dcb2f2ee270634db4",
+  "execution/baseline_summary.json": "672bc089a7a950658bbc4bc20fde88dae449cef09741e07e7f0c7e5e62ead49e",
+  "execution/README_results_zh.txt": "d57fbcc35839f017e4d82ce58f109792858f69770022c8cdd0b68d5b408a2cbd",
+  "execution/environment_failures.txt": "efa5fb451b738c691c615cbd4c6006d35ddd70957e2baf06bba6be606de88ac7",
+  "execution/install.log": "a88ae1eae19a9b6d31415f87944096dbae829ebfa6edc96fb1ac6171a3216428",
+  "execution/failed_prebuilt_0319.log": "d3a049dc1b7d39c91310b330feaf507548a56b4bbc07550f53dcb1865e68134a",
+  "execution/failed_source_build_1.log": "b8801179f6bf7a2d940b8cdd82be8dedd76273c795d7bbad3ffb431454829643",
+  "execution/source_build_2.log": "c508ecec054f83abdca07eecb2b0828c3c844a3a0191d010c6ad21722f7992c9",
+  "execution/build_tools_install.log": "90a209295a8be16a36ca75f7eb76282a22754a73cf7b8af55d64068487fa10ed",
+  "execution/retry_run.log": "6a54fc6cd1deeca38accccdb7481bbf6e9d0949738a77a6cd40fd0fc9080f058"
+}
