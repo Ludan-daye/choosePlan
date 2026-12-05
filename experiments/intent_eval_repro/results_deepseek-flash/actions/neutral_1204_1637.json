@@ -1,0 +1,56 @@
+{
+  "rows": 104,
+  "task_scores": [
+    {
+      "task": "actions",
+      "condition": "neutral",
+      "k": 1,
+      "n": 104,
+      "metric": "accuracy",
+      "value": 0.38461538461538464,
+      "scored_n": 104,
+      "successes": 40,
+      "runtime_errors": 0
+    }
+  ],
+  "state_adoption": [
+    {
+      "task": "actions",
+      "condition": "neutral",
+      "k": 1,
+      "n": 104,
+      "current": 61,
+      "stale": 0,
+      "mixed": 3,
+      "missing": 40,
+      "unmeasurable": 0,
+      "coverage": 1.0,
+      "current_rate": 0.5865384615384616,
+      "slot_error_rate": 0.41346153846153844,
+      "substitution_rate": 0.0
+    }
+  ],
+  "diagnostics": {
+    "completed": 104,
+    "runtime_errors": 0,
+    "fallback_trajectories": 0,
+    "fallback_rate": 0.0,
+    "truncation": {
+      "any_turn": 0,
+      "final_answer": 0,
+      "user_context": 0,
+      "assistant_context": 0,
+      "final_answer_context": 0
+    },
+    "termination_reasons": {
+      "exhausted_shards": 64,
+      "correct_answer": 40
+    }
+  },
+  "coverage": {
+    "expected": 104,
+    "observed": 104,
+    "unique": 104,
+    "complete": true
+  }
+}

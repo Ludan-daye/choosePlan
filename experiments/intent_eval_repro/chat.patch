@@ -1,0 +1,29 @@
+--- a/src/chat.py
++++ b/src/chat.py
+@@ -60,6 +60,13 @@
+         self, messages: list[dict[str, str]]
+     ) -> int | None:
+         """Return the exact vLLM completion budget for a chat-formatted prompt."""
++        if getattr(self, "api_mode", "") in ("openai", "openai_reasoning"):
++            # choosePlan repro: hosted APIs have no /tokenize (DeepSeek answers 401).
++            # Estimate ~3 chars/token against the paper's 32768-token serving limit.
++            limit = int(os.environ.get("INTENT_OPENAI_CONTEXT_TOKENS", "32768"))
++            chars = sum(len(message["content"]) for message in messages)
++            available = limit - chars // 3
++            return available if available > 0 else None
+         payload = json.dumps(
+             {
+                 "model": self.model,
+@@ -146,7 +153,11 @@
+                         n=samples,
+                         seed=seed,
+                         timeout=self.timeout,
+-                        **({} if api_mode == "openai" else {
++                        # choosePlan repro: INTENT_OPENAI_EXTRA_BODY (JSON) lets DeepSeek
++                        # receive {"thinking": {"type": "disabled"}} in openai mode.
++                        **({"extra_body": json.loads(os.environ["INTENT_OPENAI_EXTRA_BODY"])}
++                           if api_mode == "openai" and os.environ.get("INTENT_OPENAI_EXTRA_BODY")
++                           else {} if api_mode == "openai" else {
+                             "extra_body": {"chat_template_kwargs": {"enable_thinking": False}}
+                         }),
+                         **format_kwargs,

@@ -1,0 +1,413 @@
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights:   0%|          | 1/399 [00:00<06:10,  1.07it/s]Loading weights:   1%|          | 2/399 [00:01<05:31,  1.20it/s]Loading weights:   1%|▏         | 5/399 [00:01<01:51,  3.54it/s]Loading weights:   4%|▍         | 17/399 [00:02<00:28, 13.22it/s]Loading weights:   6%|▌         | 23/399 [00:02<00:28, 13.42it/s]Loading weights:   7%|▋         | 26/399 [00:03<00:32, 11.56it/s]Loading weights:   7%|▋         | 28/399 [00:03<00:30, 12.04it/s]Loading weights:   8%|▊         | 31/399 [00:03<00:39,  9.27it/s]Loading weights:   8%|▊         | 33/399 [00:03<00:40,  9.00it/s]Loading weights:   9%|▉         | 35/399 [00:04<00:44,  8.17it/s]Loading weights:   9%|▉         | 36/399 [00:04<01:11,  5.09it/s]Loading weights:  10%|▉         | 38/399 [00:08<03:40,  1.64it/s]Loading weights:  10%|█         | 40/399 [00:08<03:07,  1.92it/s]Loading weights:  11%|█         | 42/399 [00:09<02:34,  2.30it/s]Loading weights:  11%|█         | 43/399 [00:09<02:25,  2.45it/s]Loading weights:  11%|█         | 44/399 [00:10<03:13,  1.84it/s]Loading weights:  12%|█▏        | 46/399 [00:11<03:11,  1.84it/s]Loading weights:  12%|█▏        | 48/399 [00:12<03:08,  1.87it/s]Loading weights:  12%|█▏        | 49/399 [00:13<03:37,  1.61it/s]Loading weights:  13%|█▎        | 50/399 [00:14<03:22,  1.73it/s]Loading weights:  14%|█▍        | 57/399 [00:14<01:06,  5.15it/s]Loading weights:  15%|█▍        | 59/399 [00:14<00:56,  6.05it/s]Loading weights:  16%|█▌        | 63/399 [00:14<00:37,  8.88it/s]Loading weights:  18%|█▊        | 71/399 [00:14<00:21, 15.59it/s]Loading weights:  19%|█▉        | 75/399 [00:14<00:17, 18.35it/s]Loading weights:  20%|█▉        | 79/399 [00:14<00:15, 21.22it/s]Loading weights:  21%|██        | 83/399 [00:15<00:15, 21.03it/s]Loading weights:  23%|██▎       | 91/399 [00:15<00:10, 29.82it/s]Loading weights:  24%|██▍       | 95/399 [00:15<00:10, 28.80it/s]Loading weights:  26%|██▌       | 102/399 [00:15<00:08, 36.80it/s]Loading weights:  27%|██▋       | 107/399 [00:15<00:09, 29.64it/s]Loading weights:  29%|██▊       | 114/399 [00:15<00:07, 36.99it/s]Loading weights:  30%|██▉       | 119/399 [00:16<00:08, 34.82it/s]Loading weights:  32%|███▏      | 126/399 [00:16<00:06, 39.35it/s]Loading weights:  33%|███▎      | 131/399 [00:16<00:07, 37.86it/s]Loading weights:  34%|███▍      | 136/399 [00:16<00:06, 39.74it/s]Loading weights:  35%|███▌      | 141/399 [00:16<00:07, 34.34it/s]Loading weights:  37%|███▋      | 146/399 [00:16<00:08, 29.42it/s]Loading weights:  38%|███▊      | 150/399 [00:16<00:07, 31.26it/s]Loading weights:  40%|███▉      | 158/399 [00:17<00:05, 41.00it/s]Loading weights:  41%|████      | 163/399 [00:17<00:06, 36.32it/s]Loading weights:  42%|████▏     | 168/399 [00:17<00:06, 36.78it/s]Loading weights:  43%|████▎     | 172/399 [00:17<00:07, 29.94it/s]Loading weights:  45%|████▍     | 179/399 [00:17<00:06, 33.16it/s]Loading weights:  46%|████▌     | 183/399 [00:17<00:06, 33.95it/s]Loading weights:  47%|████▋     | 189/399 [00:18<00:05, 35.62it/s]Loading weights:  48%|████▊     | 193/399 [00:18<00:06, 32.45it/s]Loading weights:  50%|█████     | 201/399 [00:18<00:04, 39.91it/s]Loading weights:  52%|█████▏    | 206/399 [00:18<00:04, 39.78it/s]Loading weights:  53%|█████▎    | 212/399 [00:18<00:04, 43.30it/s]Loading weights:  54%|█████▍    | 217/399 [00:18<00:04, 41.38it/s]Loading weights:  56%|█████▌    | 222/399 [00:19<00:08, 20.04it/s]Loading weights:  57%|█████▋    | 226/399 [00:23<00:53,  3.23it/s]Loading weights:  57%|█████▋    | 229/399 [00:25<01:02,  2.73it/s]Loading weights:  58%|█████▊    | 231/399 [00:29<01:39,  1.69it/s]Loading weights:  59%|█████▉    | 235/399 [00:31<01:34,  1.73it/s]Loading weights:  59%|█████▉    | 236/399 [00:32<01:49,  1.49it/s]Loading weights:  59%|█████▉    | 237/399 [00:33<01:45,  1.53it/s]Loading weights:  61%|██████    | 242/399 [00:33<00:55,  2.83it/s]Loading weights:  62%|██████▏   | 247/399 [00:33<00:34,  4.39it/s]Loading weights:  64%|██████▍   | 255/399 [00:33<00:18,  7.98it/s]Loading weights:  65%|██████▍   | 259/399 [00:33<00:14,  9.67it/s]Loading weights:  67%|██████▋   | 266/399 [00:33<00:09, 14.40it/s]Loading weights:  68%|██████▊   | 270/399 [00:34<00:08, 15.61it/s]Loading weights:  70%|██████▉   | 278/399 [00:34<00:05, 23.18it/s]Loading weights:  71%|███████   | 283/399 [00:34<00:04, 24.41it/s]Loading weights:  73%|███████▎  | 291/399 [00:34<00:03, 27.98it/s]Loading weights:  75%|███████▍  | 298/399 [00:34<00:02, 34.20it/s]Loading weights:  76%|███████▌  | 303/399 [00:34<00:03, 30.80it/s]Loading weights:  77%|███████▋  | 308/399 [00:35<00:02, 32.93it/s]Loading weights:  78%|███████▊  | 313/399 [00:35<00:02, 34.01it/s]Loading weights:  80%|███████▉  | 319/399 [00:35<00:02, 37.25it/s]Loading weights:  81%|████████  | 324/399 [00:35<00:01, 39.56it/s]Loading weights:  82%|████████▏ | 329/399 [00:35<00:01, 38.27it/s]Loading weights:  84%|████████▎ | 334/399 [00:35<00:01, 37.18it/s]Loading weights:  86%|████████▌ | 342/399 [00:35<00:01, 46.96it/s]Loading weights:  87%|████████▋ | 348/399 [00:36<00:01, 36.34it/s]Loading weights:  89%|████████▉ | 355/399 [00:36<00:01, 41.00it/s]Loading weights:  90%|█████████ | 360/399 [00:36<00:00, 40.11it/s]Loading weights:  91%|█████████▏| 365/399 [00:36<00:01, 33.38it/s]Loading weights:  93%|█████████▎| 370/399 [00:36<00:00, 36.30it/s]Loading weights:  94%|█████████▍| 377/399 [00:36<00:00, 41.28it/s]Loading weights:  96%|█████████▌| 382/399 [00:36<00:00, 38.52it/s]Loading weights:  97%|█████████▋| 387/399 [00:37<00:00, 40.44it/s]Loading weights:  98%|█████████▊| 392/399 [00:37<00:00, 15.22it/s]Loading weights:  99%|█████████▉| 396/399 [00:38<00:00, 15.81it/s]Loading weights: 100%|██████████| 399/399 [00:38<00:00, 10.45it/s]
+{"task_id": "sharded-GSM8K/1011", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 28.27}
+{"task_id": "sharded-GSM8K/1011", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 39.04}
+{"task_id": "sharded-GSM8K/1011", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 46.11}
+{"task_id": "sharded-GSM8K/1011", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 37.35}
+{"task_id": "sharded-GSM8K/1019", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 24.13}
+{"task_id": "sharded-GSM8K/1019", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": false, "failure_type": "other", "seconds": 31.34}
+{"task_id": "sharded-GSM8K/1019", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 24.72}
+{"task_id": "sharded-GSM8K/1019", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 11.75}
+{"task_id": "sharded-GSM8K/1027", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 19.77}
+{"task_id": "sharded-GSM8K/1027", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 19.85}
+{"task_id": "sharded-GSM8K/1027", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 21.81}
+{"task_id": "sharded-GSM8K/1027", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 19.84}
+{"task_id": "sharded-GSM8K/1047", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 31.45}
+{"task_id": "sharded-GSM8K/1047", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 52.46}
+{"task_id": "sharded-GSM8K/1047", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 54.25}
+{"task_id": "sharded-GSM8K/1047", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 46.12}
+{"task_id": "sharded-GSM8K/1058", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 11.8}
+{"task_id": "sharded-GSM8K/1058", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 13.6}
+{"task_id": "sharded-GSM8K/1058", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 19.78}
+{"task_id": "sharded-GSM8K/1058", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 16.89}
+{"task_id": "sharded-GSM8K/1059", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 16.81}
+{"task_id": "sharded-GSM8K/1059", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 20.7}
+{"task_id": "sharded-GSM8K/1059", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 20.64}
+{"task_id": "sharded-GSM8K/1059", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 20.81}
+{"task_id": "sharded-GSM8K/1066", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 10.0}
+{"task_id": "sharded-GSM8K/1066", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": false, "failure_type": "other", "seconds": 12.9}
+{"task_id": "sharded-GSM8K/1066", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 11.85}
+{"task_id": "sharded-GSM8K/1066", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 12.88}
+{"task_id": "sharded-GSM8K/1068", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 25.38}
+{"task_id": "sharded-GSM8K/1068", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": false, "failure_type": "other", "seconds": 30.19}
+{"task_id": "sharded-GSM8K/1068", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 25.85}
+{"task_id": "sharded-GSM8K/1068", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 27.19}
+{"task_id": "sharded-GSM8K/107", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 24.87}
+{"task_id": "sharded-GSM8K/107", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 36.09}
+{"task_id": "sharded-GSM8K/107", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 34.28}
+{"task_id": "sharded-GSM8K/107", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 34.7}
+{"task_id": "sharded-GSM8K/1113", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 11.98}
+{"task_id": "sharded-GSM8K/1113", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": false, "failure_type": "other", "seconds": 14.88}
+{"task_id": "sharded-GSM8K/1113", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 14.04}
+{"task_id": "sharded-GSM8K/1113", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 17.61}
+{"task_id": "sharded-GSM8K/1124", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 64.84}
+{"task_id": "sharded-GSM8K/1124", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": false, "failure_type": "other", "seconds": 25.92}
+{"task_id": "sharded-GSM8K/1124", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 24.68}
+{"task_id": "sharded-GSM8K/1124", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 22.49}
+{"task_id": "sharded-GSM8K/1131", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 29.14}
+{"task_id": "sharded-GSM8K/1131", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 39.59}
+{"task_id": "sharded-GSM8K/1131", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 39.56}
+{"task_id": "sharded-GSM8K/1131", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 39.9}
+{"task_id": "sharded-GSM8K/1132", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 16.79}
+{"task_id": "sharded-GSM8K/1132", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 19.47}
+{"task_id": "sharded-GSM8K/1132", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 18.16}
+{"task_id": "sharded-GSM8K/1132", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 17.96}
+{"task_id": "sharded-GSM8K/1166", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 43.27}
+{"task_id": "sharded-GSM8K/1166", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": false, "failure_type": "other", "seconds": 61.41}
+{"task_id": "sharded-GSM8K/1166", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 62.73}
+{"task_id": "sharded-GSM8K/1166", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 52.71}
+{"task_id": "sharded-GSM8K/117", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 21.79}
+{"task_id": "sharded-GSM8K/117", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": false, "failure_type": "other", "seconds": 16.12}
+{"task_id": "sharded-GSM8K/117", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 10.66}
+{"task_id": "sharded-GSM8K/117", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 13.05}
+{"task_id": "sharded-GSM8K/1180", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 21.06}
+{"task_id": "sharded-GSM8K/1180", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 28.32}
+{"task_id": "sharded-GSM8K/1180", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 27.31}
+{"task_id": "sharded-GSM8K/1180", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 28.68}
+{"task_id": "sharded-GSM8K/1187", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 14.4}
+{"task_id": "sharded-GSM8K/1187", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 11.14}
+{"task_id": "sharded-GSM8K/1187", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 40.07}
+{"task_id": "sharded-GSM8K/1187", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 21.78}
+{"task_id": "sharded-GSM8K/1190", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 184.33}
+{"task_id": "sharded-GSM8K/1190", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 65.31}
+{"task_id": "sharded-GSM8K/1190", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 60.22}
+{"task_id": "sharded-GSM8K/1190", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 66.62}
+{"task_id": "sharded-GSM8K/1197", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 28.45}
+{"task_id": "sharded-GSM8K/1197", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": false, "failure_type": "other", "seconds": 36.37}
+{"task_id": "sharded-GSM8K/1197", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 33.87}
+{"task_id": "sharded-GSM8K/1197", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 34.86}
+{"task_id": "sharded-GSM8K/1207", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 17.65}
+{"task_id": "sharded-GSM8K/1207", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 22.97}
+{"task_id": "sharded-GSM8K/1207", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 23.75}
+{"task_id": "sharded-GSM8K/1207", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 23.76}
+{"task_id": "sharded-GSM8K/122", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 42.15}
+{"task_id": "sharded-GSM8K/122", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": false, "failure_type": "other", "seconds": 35.0}
+{"task_id": "sharded-GSM8K/122", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 36.82}
+{"task_id": "sharded-GSM8K/122", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 49.99}
+{"task_id": "sharded-GSM8K/1240", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 17.74}
+{"task_id": "sharded-GSM8K/1240", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 20.85}
+{"task_id": "sharded-GSM8K/1240", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 20.02}
+{"task_id": "sharded-GSM8K/1240", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 28.83}
+{"task_id": "sharded-GSM8K/1246", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 13.14}
+{"task_id": "sharded-GSM8K/1246", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 13.01}
+{"task_id": "sharded-GSM8K/1246", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 13.85}
+{"task_id": "sharded-GSM8K/1246", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 13.69}
+{"task_id": "sharded-GSM8K/1247", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 19.4}
+{"task_id": "sharded-GSM8K/1247", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 22.58}
+{"task_id": "sharded-GSM8K/1247", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 22.68}
+{"task_id": "sharded-GSM8K/1247", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 22.69}
+{"task_id": "sharded-GSM8K/1260", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 27.41}
+{"task_id": "sharded-GSM8K/1260", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 30.12}
+{"task_id": "sharded-GSM8K/1260", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 29.0}
+{"task_id": "sharded-GSM8K/1260", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 30.48}
+{"task_id": "sharded-GSM8K/1269", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 36.57}
+{"task_id": "sharded-GSM8K/1269", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 49.34}
+{"task_id": "sharded-GSM8K/1269", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 49.35}
+{"task_id": "sharded-GSM8K/1269", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 48.54}
+{"task_id": "sharded-GSM8K/1287", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 17.21}
+{"task_id": "sharded-GSM8K/1287", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": false, "failure_type": "other", "seconds": 19.35}
+{"task_id": "sharded-GSM8K/1287", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 25.2}
+{"task_id": "sharded-GSM8K/1287", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 25.28}
+{"task_id": "sharded-GSM8K/1303", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 39.38}
+{"task_id": "sharded-GSM8K/1303", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": false, "failure_type": "other", "seconds": 61.93}
+{"task_id": "sharded-GSM8K/1303", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 80.14}
+{"task_id": "sharded-GSM8K/1303", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 67.1}
+{"task_id": "sharded-GSM8K/14", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 19.25}
+{"task_id": "sharded-GSM8K/14", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 22.94}
+{"task_id": "sharded-GSM8K/14", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 22.77}
+{"task_id": "sharded-GSM8K/14", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 22.83}
+{"task_id": "sharded-GSM8K/140", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 17.34}
+{"task_id": "sharded-GSM8K/140", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 22.49}
+{"task_id": "sharded-GSM8K/140", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 22.05}
+{"task_id": "sharded-GSM8K/140", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 22.65}
+{"task_id": "sharded-GSM8K/143", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 19.15}
+{"task_id": "sharded-GSM8K/143", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 27.38}
+{"task_id": "sharded-GSM8K/143", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 23.74}
+{"task_id": "sharded-GSM8K/143", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 24.44}
+{"task_id": "sharded-GSM8K/144", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 31.32}
+{"task_id": "sharded-GSM8K/144", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": false, "failure_type": "other", "seconds": 54.29}
+{"task_id": "sharded-GSM8K/144", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 57.46}
+{"task_id": "sharded-GSM8K/144", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 53.71}
+{"task_id": "sharded-GSM8K/158", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 9.99}
+{"task_id": "sharded-GSM8K/158", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 11.09}
+{"task_id": "sharded-GSM8K/158", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 9.99}
+{"task_id": "sharded-GSM8K/158", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 22.82}
+{"task_id": "sharded-GSM8K/178", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 15.03}
+{"task_id": "sharded-GSM8K/178", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 18.52}
+{"task_id": "sharded-GSM8K/178", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 18.6}
+{"task_id": "sharded-GSM8K/178", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 18.78}
+{"task_id": "sharded-GSM8K/189", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 12.8}
+{"task_id": "sharded-GSM8K/189", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 15.34}
+{"task_id": "sharded-GSM8K/189", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 15.61}
+{"task_id": "sharded-GSM8K/189", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 29.25}
+{"task_id": "sharded-GSM8K/2", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 19.09}
+{"task_id": "sharded-GSM8K/2", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 34.88}
+{"task_id": "sharded-GSM8K/2", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 23.71}
+{"task_id": "sharded-GSM8K/2", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 31.2}
+{"task_id": "sharded-GSM8K/201", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 21.65}
+{"task_id": "sharded-GSM8K/201", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 28.09}
+{"task_id": "sharded-GSM8K/201", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 20.31}
+{"task_id": "sharded-GSM8K/201", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 26.84}
+{"task_id": "sharded-GSM8K/214", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 33.4}
+{"task_id": "sharded-GSM8K/214", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 44.63}
+{"task_id": "sharded-GSM8K/214", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 42.25}
+{"task_id": "sharded-GSM8K/214", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 42.85}
+{"task_id": "sharded-GSM8K/215", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 11.15}
+{"task_id": "sharded-GSM8K/215", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 13.18}
+{"task_id": "sharded-GSM8K/215", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 9.91}
+{"task_id": "sharded-GSM8K/215", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 10.06}
+{"task_id": "sharded-GSM8K/234", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 22.39}
+{"task_id": "sharded-GSM8K/234", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": false, "failure_type": "other", "seconds": 32.15}
+{"task_id": "sharded-GSM8K/234", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 33.07}
+{"task_id": "sharded-GSM8K/234", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 32.64}
+{"task_id": "sharded-GSM8K/237", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 9.49}
+{"task_id": "sharded-GSM8K/237", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 11.42}
+{"task_id": "sharded-GSM8K/237", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 11.03}
+{"task_id": "sharded-GSM8K/237", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 11.09}
+{"task_id": "sharded-GSM8K/248", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 14.3}
+{"task_id": "sharded-GSM8K/248", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 16.33}
+{"task_id": "sharded-GSM8K/248", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 16.61}
+{"task_id": "sharded-GSM8K/248", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 16.9}
+{"task_id": "sharded-GSM8K/267", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 23.82}
+{"task_id": "sharded-GSM8K/267", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": false, "failure_type": "other", "seconds": 38.65}
+{"task_id": "sharded-GSM8K/267", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 37.86}
+{"task_id": "sharded-GSM8K/267", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 44.55}
+{"task_id": "sharded-GSM8K/283", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 14.19}
+{"task_id": "sharded-GSM8K/283", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 27.99}
+{"task_id": "sharded-GSM8K/283", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 26.01}
+{"task_id": "sharded-GSM8K/283", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 25.59}
+{"task_id": "sharded-GSM8K/288", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 23.41}
+{"task_id": "sharded-GSM8K/288", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 25.87}
+{"task_id": "sharded-GSM8K/288", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 26.09}
+{"task_id": "sharded-GSM8K/288", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 25.83}
+{"task_id": "sharded-GSM8K/307", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 24.47}
+{"task_id": "sharded-GSM8K/307", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 29.65}
+{"task_id": "sharded-GSM8K/307", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 30.08}
+{"task_id": "sharded-GSM8K/307", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 36.2}
+{"task_id": "sharded-GSM8K/315", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 18.21}
+{"task_id": "sharded-GSM8K/315", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 22.37}
+{"task_id": "sharded-GSM8K/315", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 24.02}
+{"task_id": "sharded-GSM8K/315", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 45.1}
+{"task_id": "sharded-GSM8K/346", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 37.99}
+{"task_id": "sharded-GSM8K/346", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 53.35}
+{"task_id": "sharded-GSM8K/346", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 50.98}
+{"task_id": "sharded-GSM8K/346", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 49.47}
+{"task_id": "sharded-GSM8K/359", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 60.15}
+{"task_id": "sharded-GSM8K/359", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": false, "failure_type": "other", "seconds": 88.63}
+{"task_id": "sharded-GSM8K/359", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 88.98}
+{"task_id": "sharded-GSM8K/359", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 87.64}
+{"task_id": "sharded-GSM8K/369", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 28.34}
+{"task_id": "sharded-GSM8K/369", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": false, "failure_type": "other", "seconds": 35.88}
+{"task_id": "sharded-GSM8K/369", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 27.57}
+{"task_id": "sharded-GSM8K/369", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 41.94}
+{"task_id": "sharded-GSM8K/378", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 21.23}
+{"task_id": "sharded-GSM8K/378", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 29.7}
+{"task_id": "sharded-GSM8K/378", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 28.05}
+{"task_id": "sharded-GSM8K/378", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 26.67}
+{"task_id": "sharded-GSM8K/40", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 14.82}
+{"task_id": "sharded-GSM8K/40", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 13.39}
+{"task_id": "sharded-GSM8K/40", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 17.01}
+{"task_id": "sharded-GSM8K/40", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 17.45}
+{"task_id": "sharded-GSM8K/401", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 19.32}
+{"task_id": "sharded-GSM8K/401", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 21.1}
+{"task_id": "sharded-GSM8K/401", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 21.53}
+{"task_id": "sharded-GSM8K/401", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 17.62}
+{"task_id": "sharded-GSM8K/416", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 27.26}
+{"task_id": "sharded-GSM8K/416", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 39.68}
+{"task_id": "sharded-GSM8K/416", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 41.79}
+{"task_id": "sharded-GSM8K/416", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 37.24}
+{"task_id": "sharded-GSM8K/417", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 17.95}
+{"task_id": "sharded-GSM8K/417", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 20.29}
+{"task_id": "sharded-GSM8K/417", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 26.17}
+{"task_id": "sharded-GSM8K/417", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 23.37}
+{"task_id": "sharded-GSM8K/420", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 48.09}
+{"task_id": "sharded-GSM8K/420", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 60.41}
+{"task_id": "sharded-GSM8K/420", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 58.38}
+{"task_id": "sharded-GSM8K/420", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 56.58}
+{"task_id": "sharded-GSM8K/427", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 60.66}
+{"task_id": "sharded-GSM8K/427", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": false, "failure_type": "other", "seconds": 395.72}
+{"task_id": "sharded-GSM8K/427", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 261.03}
+{"task_id": "sharded-GSM8K/427", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 100.69}
+{"task_id": "sharded-GSM8K/435", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 14.61}
+{"task_id": "sharded-GSM8K/435", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": false, "failure_type": "other", "seconds": 15.18}
+{"task_id": "sharded-GSM8K/435", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 11.43}
+{"task_id": "sharded-GSM8K/435", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 30.49}
+{"task_id": "sharded-GSM8K/44", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 26.73}
+{"task_id": "sharded-GSM8K/44", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 32.63}
+{"task_id": "sharded-GSM8K/44", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 30.08}
+{"task_id": "sharded-GSM8K/44", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 28.57}
+{"task_id": "sharded-GSM8K/465", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 24.11}
+{"task_id": "sharded-GSM8K/465", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 31.98}
+{"task_id": "sharded-GSM8K/465", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 32.39}
+{"task_id": "sharded-GSM8K/465", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 33.1}
+{"task_id": "sharded-GSM8K/477", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 18.93}
+{"task_id": "sharded-GSM8K/477", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 22.5}
+{"task_id": "sharded-GSM8K/477", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 22.62}
+{"task_id": "sharded-GSM8K/477", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 22.71}
+{"task_id": "sharded-GSM8K/510", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 38.3}
+{"task_id": "sharded-GSM8K/510", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": false, "failure_type": "other", "seconds": 54.52}
+{"task_id": "sharded-GSM8K/510", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 54.22}
+{"task_id": "sharded-GSM8K/510", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 53.01}
+{"task_id": "sharded-GSM8K/534", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 23.63}
+{"task_id": "sharded-GSM8K/534", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": false, "failure_type": "other", "seconds": 31.48}
+{"task_id": "sharded-GSM8K/534", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 31.31}
+{"task_id": "sharded-GSM8K/534", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 31.47}
+{"task_id": "sharded-GSM8K/535", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 16.01}
+{"task_id": "sharded-GSM8K/535", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 16.86}
+{"task_id": "sharded-GSM8K/535", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 35.86}
+{"task_id": "sharded-GSM8K/535", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 29.28}
+{"task_id": "sharded-GSM8K/543", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 16.7}
+{"task_id": "sharded-GSM8K/543", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 23.67}
+{"task_id": "sharded-GSM8K/543", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 20.27}
+{"task_id": "sharded-GSM8K/543", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 18.69}
+{"task_id": "sharded-GSM8K/547", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 23.27}
+{"task_id": "sharded-GSM8K/547", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 25.32}
+{"task_id": "sharded-GSM8K/547", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 25.65}
+{"task_id": "sharded-GSM8K/547", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 25.93}
+{"task_id": "sharded-GSM8K/562", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 74.18}
+{"task_id": "sharded-GSM8K/562", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": false, "failure_type": "other", "seconds": 111.49}
+{"task_id": "sharded-GSM8K/562", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 73.54}
+{"task_id": "sharded-GSM8K/562", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 88.85}
+{"task_id": "sharded-GSM8K/576", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 38.75}
+{"task_id": "sharded-GSM8K/576", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": false, "failure_type": "other", "seconds": 63.1}
+{"task_id": "sharded-GSM8K/576", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 67.13}
+{"task_id": "sharded-GSM8K/576", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 65.53}
+{"task_id": "sharded-GSM8K/584", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 22.35}
+{"task_id": "sharded-GSM8K/584", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": false, "failure_type": "other", "seconds": 23.03}
+{"task_id": "sharded-GSM8K/584", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 23.28}
+{"task_id": "sharded-GSM8K/584", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 22.97}
+{"task_id": "sharded-GSM8K/598", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 19.16}
+{"task_id": "sharded-GSM8K/598", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 23.04}
+{"task_id": "sharded-GSM8K/598", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 22.87}
+{"task_id": "sharded-GSM8K/598", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 23.17}
+{"task_id": "sharded-GSM8K/621", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 18.71}
+{"task_id": "sharded-GSM8K/621", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 23.5}
+{"task_id": "sharded-GSM8K/621", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 23.0}
+{"task_id": "sharded-GSM8K/621", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 23.31}
+{"task_id": "sharded-GSM8K/642", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 37.84}
+{"task_id": "sharded-GSM8K/642", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": false, "failure_type": "other", "seconds": 56.4}
+{"task_id": "sharded-GSM8K/642", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 55.75}
+{"task_id": "sharded-GSM8K/642", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 56.47}
+{"task_id": "sharded-GSM8K/646", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 21.41}
+{"task_id": "sharded-GSM8K/646", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 28.26}
+{"task_id": "sharded-GSM8K/646", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 27.92}
+{"task_id": "sharded-GSM8K/646", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 27.3}
+{"task_id": "sharded-GSM8K/651", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 18.08}
+{"task_id": "sharded-GSM8K/651", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 24.64}
+{"task_id": "sharded-GSM8K/651", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 23.22}
+{"task_id": "sharded-GSM8K/651", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 50.63}
+{"task_id": "sharded-GSM8K/698", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 17.75}
+{"task_id": "sharded-GSM8K/698", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 19.24}
+{"task_id": "sharded-GSM8K/698", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 19.27}
+{"task_id": "sharded-GSM8K/698", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 18.19}
+{"task_id": "sharded-GSM8K/728", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 16.6}
+{"task_id": "sharded-GSM8K/728", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 19.24}
+{"task_id": "sharded-GSM8K/728", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 22.52}
+{"task_id": "sharded-GSM8K/728", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 22.75}
+{"task_id": "sharded-GSM8K/739", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 12.18}
+{"task_id": "sharded-GSM8K/739", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 16.69}
+{"task_id": "sharded-GSM8K/739", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 19.78}
+{"task_id": "sharded-GSM8K/739", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 19.78}
+{"task_id": "sharded-GSM8K/740", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 33.95}
+{"task_id": "sharded-GSM8K/740", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 36.33}
+{"task_id": "sharded-GSM8K/740", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 36.31}
+{"task_id": "sharded-GSM8K/740", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 37.53}
+{"task_id": "sharded-GSM8K/751", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 10.62}
+{"task_id": "sharded-GSM8K/751", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 6.01}
+{"task_id": "sharded-GSM8K/751", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 7.76}
+{"task_id": "sharded-GSM8K/751", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 18.51}
+{"task_id": "sharded-GSM8K/752", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 16.37}
+{"task_id": "sharded-GSM8K/752", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 5.75}
+{"task_id": "sharded-GSM8K/752", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 10.7}
+{"task_id": "sharded-GSM8K/752", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 10.99}
+{"task_id": "sharded-GSM8K/784", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 22.01}
+{"task_id": "sharded-GSM8K/784", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 25.46}
+{"task_id": "sharded-GSM8K/784", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 25.63}
+{"task_id": "sharded-GSM8K/784", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 23.21}
+{"task_id": "sharded-GSM8K/799", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 11.38}
+{"task_id": "sharded-GSM8K/799", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 13.81}
+{"task_id": "sharded-GSM8K/799", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 13.58}
+{"task_id": "sharded-GSM8K/799", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 13.58}
+{"task_id": "sharded-GSM8K/808", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 18.99}
+{"task_id": "sharded-GSM8K/808", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": false, "failure_type": "other", "seconds": 20.57}
+{"task_id": "sharded-GSM8K/808", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 22.16}
+{"task_id": "sharded-GSM8K/808", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 22.22}
+{"task_id": "sharded-GSM8K/825", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 28.78}
+{"task_id": "sharded-GSM8K/825", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 40.05}
+{"task_id": "sharded-GSM8K/825", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 38.07}
+{"task_id": "sharded-GSM8K/825", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 41.93}
+{"task_id": "sharded-GSM8K/829", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 21.29}
+{"task_id": "sharded-GSM8K/829", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 27.45}
+{"task_id": "sharded-GSM8K/829", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 28.33}
+{"task_id": "sharded-GSM8K/829", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 27.73}
+{"task_id": "sharded-GSM8K/855", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 38.77}
+{"task_id": "sharded-GSM8K/855", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 37.98}
+{"task_id": "sharded-GSM8K/855", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 76.78}
+{"task_id": "sharded-GSM8K/855", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 53.27}
+{"task_id": "sharded-GSM8K/856", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 21.04}
+{"task_id": "sharded-GSM8K/856", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 24.46}
+{"task_id": "sharded-GSM8K/856", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 25.54}
+{"task_id": "sharded-GSM8K/856", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 25.34}
+{"task_id": "sharded-GSM8K/871", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 18.92}
+{"task_id": "sharded-GSM8K/871", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 24.23}
+{"task_id": "sharded-GSM8K/871", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 23.2}
+{"task_id": "sharded-GSM8K/871", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 25.33}
+{"task_id": "sharded-GSM8K/875", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 17.17}
+{"task_id": "sharded-GSM8K/875", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": false, "failure_type": "other", "seconds": 19.79}
+{"task_id": "sharded-GSM8K/875", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 18.39}
+{"task_id": "sharded-GSM8K/875", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 18.28}
+{"task_id": "sharded-GSM8K/901", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 39.52}
+{"task_id": "sharded-GSM8K/901", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": false, "failure_type": "other", "seconds": 61.36}
+{"task_id": "sharded-GSM8K/901", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 63.46}
+{"task_id": "sharded-GSM8K/901", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 60.42}
+{"task_id": "sharded-GSM8K/913", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 21.45}
+{"task_id": "sharded-GSM8K/913", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 27.78}
+{"task_id": "sharded-GSM8K/913", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 28.0}
+{"task_id": "sharded-GSM8K/913", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 28.65}
+{"task_id": "sharded-GSM8K/916", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 26.7}
+{"task_id": "sharded-GSM8K/916", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 37.35}
+{"task_id": "sharded-GSM8K/916", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 37.11}
+{"task_id": "sharded-GSM8K/916", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 36.15}
+{"task_id": "sharded-GSM8K/927", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 23.58}
+{"task_id": "sharded-GSM8K/927", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": false, "failure_type": "other", "seconds": 30.79}
+{"task_id": "sharded-GSM8K/927", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 34.59}
+{"task_id": "sharded-GSM8K/927", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 35.02}
+{"task_id": "sharded-GSM8K/929", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 17.4}
+{"task_id": "sharded-GSM8K/929", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 21.66}
+{"task_id": "sharded-GSM8K/929", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 21.4}
+{"task_id": "sharded-GSM8K/929", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 21.07}
+{"task_id": "sharded-GSM8K/932", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 19.76}
+{"task_id": "sharded-GSM8K/932", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 22.66}
+{"task_id": "sharded-GSM8K/932", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 22.25}
+{"task_id": "sharded-GSM8K/932", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 21.35}
+{"task_id": "sharded-GSM8K/941", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 20.61}
+{"task_id": "sharded-GSM8K/941", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 27.05}
+{"task_id": "sharded-GSM8K/941", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 27.33}
+{"task_id": "sharded-GSM8K/941", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 26.71}
+{"task_id": "sharded-GSM8K/942", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 24.74}
+{"task_id": "sharded-GSM8K/942", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 34.26}
+{"task_id": "sharded-GSM8K/942", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 32.06}
+{"task_id": "sharded-GSM8K/942", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 32.08}
+{"task_id": "sharded-GSM8K/953", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 21.25}
+{"task_id": "sharded-GSM8K/953", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 26.6}
+{"task_id": "sharded-GSM8K/953", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 26.34}
+{"task_id": "sharded-GSM8K/953", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 37.07}
+{"task_id": "sharded-GSM8K/961", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 13.6}
+{"task_id": "sharded-GSM8K/961", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 16.68}
+{"task_id": "sharded-GSM8K/961", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 17.56}
+{"task_id": "sharded-GSM8K/961", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 20.4}
+{"task_id": "sharded-GSM8K/965", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 45.23}
+{"task_id": "sharded-GSM8K/965", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": false, "failure_type": "other", "seconds": 78.73}
+{"task_id": "sharded-GSM8K/965", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 79.69}
+{"task_id": "sharded-GSM8K/965", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 79.62}
+{"task_id": "sharded-GSM8K/968", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 25.93}
+{"task_id": "sharded-GSM8K/968", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 36.89}
+{"task_id": "sharded-GSM8K/968", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 37.42}
+{"task_id": "sharded-GSM8K/968", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 36.67}
+{"task_id": "sharded-GSM8K/976", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 36.25}
+{"task_id": "sharded-GSM8K/976", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": true, "failure_type": null, "seconds": 50.15}
+{"task_id": "sharded-GSM8K/976", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 50.07}
+{"task_id": "sharded-GSM8K/976", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 49.58}
+{"task_id": "sharded-GSM8K/991", "condition": "clean", "span_mode": "random", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 30.18}
+{"task_id": "sharded-GSM8K/991", "condition": "clean", "span_mode": "random", "weight": 0.3, "correct": false, "failure_type": "other", "seconds": 35.2}
+{"task_id": "sharded-GSM8K/991", "condition": "clean", "span_mode": "random", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 62.15}
+{"task_id": "sharded-GSM8K/991", "condition": "clean", "span_mode": "random", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 49.17}

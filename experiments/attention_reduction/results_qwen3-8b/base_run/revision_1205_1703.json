@@ -1,0 +1,56 @@
+{
+  "rows": 103,
+  "task_scores": [
+    {
+      "task": "math",
+      "condition": "revision",
+      "k": 1,
+      "n": 103,
+      "metric": "accuracy",
+      "value": 0.6504854368932039,
+      "scored_n": 103,
+      "successes": 67,
+      "runtime_errors": 0
+    }
+  ],
+  "state_adoption": [
+    {
+      "task": "math",
+      "condition": "revision",
+      "k": 1,
+      "n": 103,
+      "current": 67,
+      "stale": 1,
+      "mixed": 0,
+      "missing": 35,
+      "unmeasurable": 0,
+      "coverage": 1.0,
+      "current_rate": 0.6504854368932039,
+      "slot_error_rate": 0.34951456310679613,
+      "substitution_rate": 0.009708737864077669
+    }
+  ],
+  "diagnostics": {
+    "completed": 103,
+    "runtime_errors": 0,
+    "fallback_trajectories": 0,
+    "fallback_rate": 0.0,
+    "truncation": {
+      "any_turn": 1,
+      "final_answer": 0,
+      "user_context": 0,
+      "assistant_context": 0,
+      "final_answer_context": 0
+    },
+    "termination_reasons": {
+      "exhausted_shards": 36,
+      "correct_answer": 67
+    }
+  },
+  "coverage": {
+    "expected": 103,
+    "observed": 103,
+    "unique": 103,
+    "complete": true
+  }
+}

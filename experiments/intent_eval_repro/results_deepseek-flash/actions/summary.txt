@@ -1,0 +1,6 @@
+condition     n     acc  vs clean  lost gained  failure types of wrong answers
+clean       104   32.7%     +0.0pp     0      0  {'other': 70}
+neutral     104   38.5%     +5.8pp     8     14  {'other': 64}
+discussed   104   34.6%     +1.9pp    10     12  {'other': 66, 'unadopted_state': 2}
+  -> discussed errors on tasks clean got right: 10, of which answered with the rejected value: 1
+revision    104   39.4%     +6.7pp     7     14  {'other': 62, 'stale_state': 1}

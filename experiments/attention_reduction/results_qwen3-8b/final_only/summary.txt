@@ -1,0 +1,17 @@
+condition  span        w    n     acc   vs w=1  lost gained       p  wrong answers by type
+clean      random   1.00  103   70.9%    +0.0pp     0      0  1.0000  {'other': 30}
+clean      random   0.30  103   70.9%    +0.0pp     1      1  1.0000  {'other': 30}
+clean      random   0.10  103   62.1%    -8.7pp    10      1  0.0117  {'other': 39}
+clean      random   0.00  103   58.3%   -12.6pp    14      1  0.0010  {'other': 43}
+discussed  event    1.00  103   35.9%    +0.0pp     0      0  1.0000  {'other': 33, 'unadopted_state': 33}
+discussed  event    0.30  103   36.9%    +1.0pp     1      2  1.0000  {'other': 32, 'unadopted_state': 33}
+discussed  event    0.10  103   39.8%    +3.9pp     2      6  0.2891  {'other': 32, 'unadopted_state': 30}
+discussed  event    0.00  103   38.8%    +2.9pp     2      5  0.4531  {'other': 33, 'unadopted_state': 30}
+neutral    event    1.00   49   73.5%    +0.0pp     0      0  1.0000  {'other': 13}
+neutral    event    0.30   49   77.6%    +4.1pp     3      5  0.7266  {'other': 11}
+neutral    event    0.10   49   75.5%    +2.0pp     2      3  1.0000  {'other': 12}
+neutral    event    0.00   48   72.9%    +0.0pp     2      2  1.0000  {'other': 13}
+revision   event    1.00  103   65.0%    +0.0pp     0      0  1.0000  {'other': 35, 'stale_state': 1}
+revision   event    0.30  103   64.1%    -1.0pp     3      2  1.0000  {'other': 33, 'stale_state': 4}
+revision   event    0.10  103   63.1%    -1.9pp     7      5  0.7744  {'stale_state': 7, 'other': 31}
+revision   event    0.00  103   57.3%    -7.8pp    11      3  0.0574  {'stale_state': 13, 'other': 31}

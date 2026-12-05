@@ -1,0 +1,56 @@
+{
+  "rows": 103,
+  "task_scores": [
+    {
+      "task": "math",
+      "condition": "discussed",
+      "k": 1,
+      "n": 103,
+      "metric": "accuracy",
+      "value": 0.6796116504854369,
+      "scored_n": 103,
+      "successes": 70,
+      "runtime_errors": 0
+    }
+  ],
+  "state_adoption": [
+    {
+      "task": "math",
+      "condition": "discussed",
+      "k": 1,
+      "n": 103,
+      "current": 70,
+      "stale": 13,
+      "mixed": 0,
+      "missing": 20,
+      "unmeasurable": 0,
+      "coverage": 1.0,
+      "current_rate": 0.6796116504854369,
+      "slot_error_rate": 0.32038834951456313,
+      "substitution_rate": 0.1262135922330097
+    }
+  ],
+  "diagnostics": {
+    "completed": 103,
+    "runtime_errors": 0,
+    "fallback_trajectories": 0,
+    "fallback_rate": 0.0,
+    "truncation": {
+      "any_turn": 1,
+      "final_answer": 0,
+      "user_context": 0,
+      "assistant_context": 0,
+      "final_answer_context": 0
+    },
+    "termination_reasons": {
+      "exhausted_shards": 33,
+      "correct_answer": 70
+    }
+  },
+  "coverage": {
+    "expected": 103,
+    "observed": 103,
+    "unique": 103,
+    "complete": true
+  }
+}
