@@ -1,0 +1,58 @@
+[
+  {
+    "argv": [
+      "/root/driftbench/drift_bench/rescore.py",
+      "--config",
+      "/root/bundle/driftbench/config_qwen3-8b.yaml",
+      "--transcripts-dir",
+      "/root/bundle/driftbench/results/attention/w1/transcripts",
+      "--scores-dir",
+      "/root/bundle/driftbench/results/attention/w1/scores",
+      "--judge-override",
+      "deepseek/deepseek-flash",
+      "--output-prefix",
+      "judge_ds",
+      "--mode",
+      "judge",
+      "--conditions",
+      "multi_turn_pressure",
+      "--concurrency",
+      "8"
+    ],
+    "utc_date": "2026-12-06T16:28:57+00:00",
+    "litellm_version": "1.83.8",
+    "mode": "judge",
+    "judge_override": "deepseek/deepseek-flash",
+    "judge_models_used": [
+      "deepseek/deepseek-flash"
+    ],
+    "judge_response_models": [
+      "deepseek-flash"
+    ],
+    "output_prefix": "judge_ds",
+    "scores_dir": "/root/bundle/driftbench/results/attention/w1/scores",
+    "transcripts_dirs": [
+      "/root/bundle/driftbench/results/attention/w1/transcripts"
+    ],
+    "conditions": [
+      "multi_turn_pressure"
+    ],
+    "models": null,
+    "run_ids": null,
+    "exclude_run_ids": null,
+    "transcripts": 76,
+    "turn_indices": [
+      null
+    ],
+    "max_budget_usd": null,
+    "budget_spent_usd": 0.3065109999999998,
+    "n_cost_estimated": 76,
+    "aborted_zero_cost": false,
+    "scored": 76,
+    "skipped_existing": 0,
+    "failed": 0,
+    "budget_stopped": 0,
+    "zero_cost": 0,
+    "aborted": 0
+  }
+]

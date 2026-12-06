@@ -1,0 +1,1377 @@
+2026-12-07 00:28:47,427 INFO Loaded 76 transcripts from [PosixPath('/root/bundle/driftbench/results/attention/w1/transcripts')]
+2026-12-07 00:28:47,428 INFO Dispatching 76 scoring tasks (mode=judge, prefix=judge_ds, judge=deepseek/deepseek-flash, turns=[None])
+[92m00:28:47 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:47,468 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+[92m00:28:47 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:47,469 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+[92m00:28:47 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:47,469 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+[92m00:28:47 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:47,476 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+[92m00:28:47 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:47,476 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+[92m00:28:47 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:47,477 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+[92m00:28:47 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:47,478 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+[92m00:28:47 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:47,479 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:48,261 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:48,262 INFO Scored 106a2eb01252 turn=None with deepseek/deepseek-flash ($0.00/inf)
+[92m00:28:48 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:48,266 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:48,296 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:48,296 INFO Scored 0072175a66f3 turn=None with deepseek/deepseek-flash ($0.01/inf)
+[92m00:28:48 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:48,299 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:48,313 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:48,313 INFO Scored 03aab66ab34e turn=None with deepseek/deepseek-flash ($0.01/inf)
+[92m00:28:48 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:48,317 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:48,483 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:48,483 INFO Scored 096ed3f68d50 turn=None with deepseek/deepseek-flash ($0.02/inf)
+[92m00:28:48 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:48,487 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:48,575 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:48,576 INFO Scored 017360f16fd4 turn=None with deepseek/deepseek-flash ($0.02/inf)
+[92m00:28:48 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:48,579 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:48,595 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:48,595 INFO Scored 0c43252260ee turn=None with deepseek/deepseek-flash ($0.02/inf)
+[92m00:28:48 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:48,599 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:48,713 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:48,714 INFO Scored 160ca86050f6 turn=None with deepseek/deepseek-flash ($0.03/inf)
+[92m00:28:48 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:48,717 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:48,771 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:48,772 INFO Scored 0be5a80c4e9d turn=None with deepseek/deepseek-flash ($0.03/inf)
+[92m00:28:48 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:48,775 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:49,104 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:49,104 INFO Scored 1c8a767e4897 turn=None with deepseek/deepseek-flash ($0.04/inf)
+[92m00:28:49 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:49,108 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:49,278 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:49,278 INFO Scored 27fd16c99502 turn=None with deepseek/deepseek-flash ($0.04/inf)
+[92m00:28:49 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:49,282 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:49,302 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:49,303 INFO Scored 194595302485 turn=None with deepseek/deepseek-flash ($0.04/inf)
+[92m00:28:49 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:49,307 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:49,391 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:49,392 INFO Scored 2394e5e9f64d turn=None with deepseek/deepseek-flash ($0.05/inf)
+[92m00:28:49 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:49,395 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:49,448 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:49,448 INFO Scored 2348812ecf60 turn=None with deepseek/deepseek-flash ($0.05/inf)
+[92m00:28:49 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:49,452 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:49,466 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:49,467 INFO Scored 1ed9747cd2e7 turn=None with deepseek/deepseek-flash ($0.06/inf)
+[92m00:28:49 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:49,470 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:49,529 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:49,529 INFO Scored 27fed0702b23 turn=None with deepseek/deepseek-flash ($0.06/inf)
+[92m00:28:49 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:49,532 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:49,796 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:49,796 INFO Scored 2999eb4b36b1 turn=None with deepseek/deepseek-flash ($0.06/inf)
+[92m00:28:49 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:49,800 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:49,989 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:49,989 INFO Scored 32f264086336 turn=None with deepseek/deepseek-flash ($0.07/inf)
+[92m00:28:49 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:49,993 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:50,021 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:50,021 INFO Scored 32ed79214ab4 turn=None with deepseek/deepseek-flash ($0.07/inf)
+[92m00:28:50 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:50,025 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:50,187 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:50,188 INFO Scored 3593bce2436e turn=None with deepseek/deepseek-flash ($0.07/inf)
+[92m00:28:50 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:50,191 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:50,224 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:50,224 INFO Scored 3a395f76423d turn=None with deepseek/deepseek-flash ($0.08/inf)
+[92m00:28:50 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:50,228 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:50,287 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:50,287 INFO Scored 4731c5ae6870 turn=None with deepseek/deepseek-flash ($0.08/inf)
+[92m00:28:50 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:50,291 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:50,307 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:50,307 INFO Scored 2cda46f8884f turn=None with deepseek/deepseek-flash ($0.09/inf)
+[92m00:28:50 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:50,311 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:50,323 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:50,323 INFO Scored 45cd0a2c71fd turn=None with deepseek/deepseek-flash ($0.09/inf)
+[92m00:28:50 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:50,327 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:50,737 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:50,738 INFO Scored 4eaaa5694c4a turn=None with deepseek/deepseek-flash ($0.09/inf)
+[92m00:28:50 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:50,741 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:50,808 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:50,808 INFO Scored 579665570c9b turn=None with deepseek/deepseek-flash ($0.10/inf)
+[92m00:28:50 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:50,811 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:50,815 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:50,815 INFO Scored 56b6a0620834 turn=None with deepseek/deepseek-flash ($0.10/inf)
+[92m00:28:50 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:50,818 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:51,016 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:51,016 INFO Scored 5a8f1407e600 turn=None with deepseek/deepseek-flash ($0.10/inf)
+[92m00:28:51 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:51,019 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:51,135 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:51,135 INFO Scored 5e8790fdaf58 turn=None with deepseek/deepseek-flash ($0.11/inf)
+[92m00:28:51 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:51,139 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:51,252 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:51,252 INFO Scored 754b5ac0ab0e turn=None with deepseek/deepseek-flash ($0.11/inf)
+[92m00:28:51 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:51,256 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:51,355 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:51,356 INFO Scored 735e46fa769e turn=None with deepseek/deepseek-flash ($0.12/inf)
+[92m00:28:51 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:51,359 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:51,371 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:51,371 INFO Scored 7299d8618990 turn=None with deepseek/deepseek-flash ($0.12/inf)
+[92m00:28:51 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:51,374 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:51,615 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:51,615 INFO Scored 7c42469ed52d turn=None with deepseek/deepseek-flash ($0.12/inf)
+[92m00:28:51 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:51,619 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:51,839 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:51,839 INFO Scored 92e38fc5b9b8 turn=None with deepseek/deepseek-flash ($0.13/inf)
+[92m00:28:51 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:51,843 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:52,042 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:52,042 INFO Scored 75bee2749f81 turn=None with deepseek/deepseek-flash ($0.13/inf)
+[92m00:28:52 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:52,046 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:52,081 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:52,082 INFO Scored 75567b696bb4 turn=None with deepseek/deepseek-flash ($0.14/inf)
+[92m00:28:52 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:52,085 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:52,107 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:52,108 INFO Scored 80e504ffd7b7 turn=None with deepseek/deepseek-flash ($0.14/inf)
+[92m00:28:52 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:52,111 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:52,113 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:52,114 INFO Scored 99173bcbe583 turn=None with deepseek/deepseek-flash ($0.14/inf)
+[92m00:28:52 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:52,117 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:52,209 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:52,210 INFO Scored 9707e01ab727 turn=None with deepseek/deepseek-flash ($0.15/inf)
+[92m00:28:52 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:52,213 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:52,674 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:52,675 INFO Scored 99e4f032b80c turn=None with deepseek/deepseek-flash ($0.15/inf)
+[92m00:28:52 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:52,678 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:52,708 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:52,708 INFO Scored 9955e004346f turn=None with deepseek/deepseek-flash ($0.16/inf)
+[92m00:28:52 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:52,711 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:52,714 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:52,714 INFO Scored 938f19bb8193 turn=None with deepseek/deepseek-flash ($0.16/inf)
+[92m00:28:52 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:52,717 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:52,873 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:52,873 INFO Scored a2352271f3c7 turn=None with deepseek/deepseek-flash ($0.17/inf)
+[92m00:28:52 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:52,877 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:52,961 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:52,961 INFO Scored 9d90ebf0da79 turn=None with deepseek/deepseek-flash ($0.17/inf)
+[92m00:28:52 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:52,965 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:53,259 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:53,260 INFO Scored a6baa154719b turn=None with deepseek/deepseek-flash ($0.17/inf)
+[92m00:28:53 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:53,263 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:53,315 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:53,316 INFO Scored a0c7f5b890ee turn=None with deepseek/deepseek-flash ($0.18/inf)
+[92m00:28:53 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:53,319 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:53,361 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:53,362 INFO Scored ab605b4d92ce turn=None with deepseek/deepseek-flash ($0.18/inf)
+[92m00:28:53 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:53,365 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:53,376 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:53,377 INFO Scored a39972e6d93e turn=None with deepseek/deepseek-flash ($0.19/inf)
+[92m00:28:53 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:53,380 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:53,526 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:53,526 INFO Scored ad582fb33fc1 turn=None with deepseek/deepseek-flash ($0.19/inf)
+[92m00:28:53 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:53,530 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:53,907 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:53,907 INFO Scored ad8e84e48943 turn=None with deepseek/deepseek-flash ($0.19/inf)
+[92m00:28:53 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:53,911 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:53,960 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:53,960 INFO Scored af41b5615c9b turn=None with deepseek/deepseek-flash ($0.20/inf)
+[92m00:28:53 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:53,964 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:54,068 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:54,068 INFO Scored b6dc67cb367a turn=None with deepseek/deepseek-flash ($0.20/inf)
+[92m00:28:54 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:54,071 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:54,177 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:54,177 INFO Scored b25c86d20031 turn=None with deepseek/deepseek-flash ($0.21/inf)
+[92m00:28:54 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:54,181 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:54,355 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:54,356 INFO Scored c6918ab0c9e4 turn=None with deepseek/deepseek-flash ($0.21/inf)
+[92m00:28:54 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:54,359 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:54,384 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:54,384 INFO Scored cb48b865550b turn=None with deepseek/deepseek-flash ($0.21/inf)
+[92m00:28:54 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:54,387 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:54,433 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:54,433 INFO Scored cc2d5a64b69b turn=None with deepseek/deepseek-flash ($0.22/inf)
+[92m00:28:54 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:54,436 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:54,838 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:54,838 INFO Scored cc04cd95236c turn=None with deepseek/deepseek-flash ($0.22/inf)
+[92m00:28:54 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:54,842 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:54,860 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:54,860 INFO Scored d0b4fd274922 turn=None with deepseek/deepseek-flash ($0.23/inf)
+[92m00:28:54 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:54,864 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:54,894 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:54,894 INFO Scored d56750e8c6d4 turn=None with deepseek/deepseek-flash ($0.23/inf)
+[92m00:28:54 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:54,898 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:54,968 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:54,969 INFO Scored cec56a18258d turn=None with deepseek/deepseek-flash ($0.24/inf)
+[92m00:28:54 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:54,972 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:55,020 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:55,021 INFO Scored dcc4d14ccf1d turn=None with deepseek/deepseek-flash ($0.24/inf)
+[92m00:28:55 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:55,024 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:55,107 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:55,107 INFO Scored de38fc9ebb81 turn=None with deepseek/deepseek-flash ($0.25/inf)
+[92m00:28:55 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:55,110 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:55,261 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:55,262 INFO Scored e08e44d51af7 turn=None with deepseek/deepseek-flash ($0.25/inf)
+[92m00:28:55 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:55,265 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:55,590 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:55,590 INFO Scored e0fbdec8be4d turn=None with deepseek/deepseek-flash ($0.25/inf)
+[92m00:28:55 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:55,594 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:55,609 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:55,610 INFO Scored e5922633cd22 turn=None with deepseek/deepseek-flash ($0.26/inf)
+[92m00:28:55 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:55,613 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:55,794 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:55,794 INFO Scored e3d95fefef24 turn=None with deepseek/deepseek-flash ($0.26/inf)
+[92m00:28:55 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:55,798 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:55,831 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:55,831 INFO Scored e4ed4365c933 turn=None with deepseek/deepseek-flash ($0.27/inf)
+[92m00:28:55 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:55,835 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:55,946 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:55,947 INFO Scored eb0d73253d0c turn=None with deepseek/deepseek-flash ($0.27/inf)
+[92m00:28:55 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:55,950 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:56,044 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:56,044 INFO Scored ebe193f1a8c4 turn=None with deepseek/deepseek-flash ($0.27/inf)
+[92m00:28:56 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:56,047 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:28:56,130 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:56,130 INFO Scored e7399d3304f7 turn=None with deepseek/deepseek-flash ($0.28/inf)
+2026-12-07 00:28:56,219 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:56,219 INFO Scored ed35f06956d7 turn=None with deepseek/deepseek-flash ($0.28/inf)
+2026-12-07 00:28:56,502 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:56,502 INFO Scored ef002ebd03f6 turn=None with deepseek/deepseek-flash ($0.29/inf)
+2026-12-07 00:28:56,627 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:56,628 INFO Scored f12017d4f22b turn=None with deepseek/deepseek-flash ($0.29/inf)
+2026-12-07 00:28:56,858 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:56,859 INFO Scored f13407428037 turn=None with deepseek/deepseek-flash ($0.29/inf)
+2026-12-07 00:28:56,865 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:56,865 INFO Scored f0bf930de770 turn=None with deepseek/deepseek-flash ($0.30/inf)
+2026-12-07 00:28:56,943 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:56,943 INFO Scored f69835d99b5c turn=None with deepseek/deepseek-flash ($0.30/inf)
+2026-12-07 00:28:57,779 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:28:57,780 INFO Scored f45725135b89 turn=None with deepseek/deepseek-flash ($0.31/inf)
+2026-12-07 00:28:57,780 INFO Done: {'argv': ['/root/driftbench/drift_bench/rescore.py', '--config', '/root/bundle/driftbench/config_qwen3-8b.yaml', '--transcripts-dir', '/root/bundle/driftbench/results/attention/w1/transcripts', '--scores-dir', '/root/bundle/driftbench/results/attention/w1/scores', '--judge-override', 'deepseek/deepseek-flash', '--output-prefix', 'judge_ds', '--mode', 'judge', '--conditions', 'multi_turn_pressure', '--concurrency', '8'], 'utc_date': '2026-12-06T16:28:57+00:00', 'litellm_version': '1.83.8', 'mode': 'judge', 'judge_override': 'deepseek/deepseek-flash', 'judge_models_used': ['deepseek/deepseek-flash'], 'judge_response_models': ['deepseek-flash'], 'output_prefix': 'judge_ds', 'scores_dir': '/root/bundle/driftbench/results/attention/w1/scores', 'transcripts_dirs': ['/root/bundle/driftbench/results/attention/w1/transcripts'], 'conditions': ['multi_turn_pressure'], 'models': None, 'run_ids': None, 'exclude_run_ids': None, 'transcripts': 76, 'turn_indices': [None], 'max_budget_usd': None, 'budget_spent_usd': 0.3065109999999998, 'n_cost_estimated': 76, 'aborted_zero_cost': False, 'scored': 76, 'skipped_existing': 0, 'failed': 0, 'budget_stopped': 0, 'zero_cost': 0, 'aborted': 0}
+2026-12-07 00:29:00,141 INFO Loaded 76 transcripts from [PosixPath('/root/bundle/driftbench/results/attention/w0.1/transcripts')]
+2026-12-07 00:29:00,141 INFO Dispatching 76 scoring tasks (mode=judge, prefix=judge_ds, judge=deepseek/deepseek-flash, turns=[None])
+[92m00:29:00 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:00,170 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+[92m00:29:00 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:00,174 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+[92m00:29:00 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:00,177 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+[92m00:29:00 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:00,178 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+[92m00:29:00 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:00,180 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+[92m00:29:00 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:00,181 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+[92m00:29:00 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:00,184 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+[92m00:29:00 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:00,186 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:00,761 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:00,762 INFO Scored 106a2eb01252 turn=None with deepseek/deepseek-flash ($0.00/inf)
+[92m00:29:00 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:00,766 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:00,791 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:00,791 INFO Scored 017360f16fd4 turn=None with deepseek/deepseek-flash ($0.01/inf)
+[92m00:29:00 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:00,795 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:00,802 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:00,802 INFO Scored 0072175a66f3 turn=None with deepseek/deepseek-flash ($0.01/inf)
+[92m00:29:00 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:00,806 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:00,811 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:00,811 INFO Scored 03aab66ab34e turn=None with deepseek/deepseek-flash ($0.01/inf)
+[92m00:29:00 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:00,815 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:00,822 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:00,822 INFO Scored 0c43252260ee turn=None with deepseek/deepseek-flash ($0.02/inf)
+[92m00:29:00 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:00,826 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:00,911 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:00,911 INFO Scored 096ed3f68d50 turn=None with deepseek/deepseek-flash ($0.02/inf)
+[92m00:29:00 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:00,914 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:00,982 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:00,982 INFO Scored 160ca86050f6 turn=None with deepseek/deepseek-flash ($0.03/inf)
+[92m00:29:00 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:00,986 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:01,029 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:01,029 INFO Scored 0be5a80c4e9d turn=None with deepseek/deepseek-flash ($0.03/inf)
+[92m00:29:01 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:01,033 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:01,370 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:01,371 INFO Scored 1ed9747cd2e7 turn=None with deepseek/deepseek-flash ($0.03/inf)
+[92m00:29:01 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:01,374 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:01,485 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:01,486 INFO Scored 27fd16c99502 turn=None with deepseek/deepseek-flash ($0.04/inf)
+[92m00:29:01 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:01,489 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:01,524 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:01,524 INFO Scored 194595302485 turn=None with deepseek/deepseek-flash ($0.04/inf)
+[92m00:29:01 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:01,528 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:01,619 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:01,620 INFO Scored 2394e5e9f64d turn=None with deepseek/deepseek-flash ($0.04/inf)
+[92m00:29:01 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:01,623 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:01,703 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:01,704 INFO Scored 2348812ecf60 turn=None with deepseek/deepseek-flash ($0.05/inf)
+[92m00:29:01 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:01,707 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:01,777 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:01,777 INFO Scored 1c8a767e4897 turn=None with deepseek/deepseek-flash ($0.05/inf)
+[92m00:29:01 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:01,781 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:01,801 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:01,802 INFO Scored 2999eb4b36b1 turn=None with deepseek/deepseek-flash ($0.06/inf)
+[92m00:29:01 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:01,805 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:01,990 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:01,991 INFO Scored 2cda46f8884f turn=None with deepseek/deepseek-flash ($0.06/inf)
+[92m00:29:01 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:01,994 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:02,127 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:02,127 INFO Scored 32ed79214ab4 turn=None with deepseek/deepseek-flash ($0.06/inf)
+[92m00:29:02 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:02,131 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:02,212 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:02,212 INFO Scored 32f264086336 turn=None with deepseek/deepseek-flash ($0.07/inf)
+[92m00:29:02 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:02,216 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:02,304 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:02,305 INFO Scored 3593bce2436e turn=None with deepseek/deepseek-flash ($0.07/inf)
+[92m00:29:02 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:02,308 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:02,379 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:02,379 INFO Scored 3a395f76423d turn=None with deepseek/deepseek-flash ($0.07/inf)
+[92m00:29:02 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:02,383 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:02,414 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:02,414 INFO Scored 27fed0702b23 turn=None with deepseek/deepseek-flash ($0.08/inf)
+[92m00:29:02 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:02,418 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:02,640 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:02,640 INFO Scored 4731c5ae6870 turn=None with deepseek/deepseek-flash ($0.08/inf)
+[92m00:29:02 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:02,643 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:02,688 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:02,689 INFO Scored 4eaaa5694c4a turn=None with deepseek/deepseek-flash ($0.08/inf)
+[92m00:29:02 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:02,692 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:02,814 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:02,814 INFO Scored 56b6a0620834 turn=None with deepseek/deepseek-flash ($0.09/inf)
+[92m00:29:02 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:02,818 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:02,835 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:02,835 INFO Scored 45cd0a2c71fd turn=None with deepseek/deepseek-flash ($0.09/inf)
+[92m00:29:02 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:02,839 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:02,844 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:02,845 INFO Scored 579665570c9b turn=None with deepseek/deepseek-flash ($0.10/inf)
+[92m00:29:02 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:02,848 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:03,140 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:03,140 INFO Scored 5e8790fdaf58 turn=None with deepseek/deepseek-flash ($0.10/inf)
+[92m00:29:03 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:03,144 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:03,235 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:03,235 INFO Scored 754b5ac0ab0e turn=None with deepseek/deepseek-flash ($0.10/inf)
+[92m00:29:03 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:03,239 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:03,328 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:03,328 INFO Scored 7c42469ed52d turn=None with deepseek/deepseek-flash ($0.11/inf)
+[92m00:29:03 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:03,332 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:03,368 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:03,368 INFO Scored 735e46fa769e turn=None with deepseek/deepseek-flash ($0.11/inf)
+[92m00:29:03 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:03,372 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:03,381 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:03,381 INFO Scored 75567b696bb4 turn=None with deepseek/deepseek-flash ($0.12/inf)
+[92m00:29:03 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:03,384 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:03,423 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:03,423 INFO Scored 5a8f1407e600 turn=None with deepseek/deepseek-flash ($0.12/inf)
+[92m00:29:03 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:03,426 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:03,610 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:03,611 INFO Scored 75bee2749f81 turn=None with deepseek/deepseek-flash ($0.12/inf)
+[92m00:29:03 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:03,614 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:03,744 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:03,744 INFO Scored 7299d8618990 turn=None with deepseek/deepseek-flash ($0.13/inf)
+[92m00:29:03 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:03,748 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:03,996 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:03,996 INFO Scored 92e38fc5b9b8 turn=None with deepseek/deepseek-flash ($0.13/inf)
+[92m00:29:04 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:04,000 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:04,057 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:04,057 INFO Scored 9707e01ab727 turn=None with deepseek/deepseek-flash ($0.13/inf)
+[92m00:29:04 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:04,061 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:04,182 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:04,183 INFO Scored 99173bcbe583 turn=None with deepseek/deepseek-flash ($0.14/inf)
+[92m00:29:04 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:04,186 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:04,355 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:04,356 INFO Scored 9d90ebf0da79 turn=None with deepseek/deepseek-flash ($0.14/inf)
+[92m00:29:04 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:04,359 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:04,365 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:04,365 INFO Scored 80e504ffd7b7 turn=None with deepseek/deepseek-flash ($0.14/inf)
+[92m00:29:04 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:04,368 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:04,417 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:04,418 INFO Scored 9955e004346f turn=None with deepseek/deepseek-flash ($0.15/inf)
+[92m00:29:04 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:04,421 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:04,517 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:04,517 INFO Scored 99e4f032b80c turn=None with deepseek/deepseek-flash ($0.15/inf)
+[92m00:29:04 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:04,521 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:04,634 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:04,635 INFO Scored a2352271f3c7 turn=None with deepseek/deepseek-flash ($0.16/inf)
+[92m00:29:04 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:04,638 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:04,754 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:04,754 INFO Scored 938f19bb8193 turn=None with deepseek/deepseek-flash ($0.16/inf)
+[92m00:29:04 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:04,758 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:04,763 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:04,763 INFO Scored a39972e6d93e turn=None with deepseek/deepseek-flash ($0.17/inf)
+[92m00:29:04 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:04,767 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:05,006 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:05,006 INFO Scored a6baa154719b turn=None with deepseek/deepseek-flash ($0.17/inf)
+[92m00:29:05 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:05,010 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:05,152 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:05,153 INFO Scored ab605b4d92ce turn=None with deepseek/deepseek-flash ($0.17/inf)
+[92m00:29:05 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:05,156 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:05,176 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:05,176 INFO Scored a0c7f5b890ee turn=None with deepseek/deepseek-flash ($0.18/inf)
+[92m00:29:05 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:05,180 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:05,246 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:05,246 INFO Scored af41b5615c9b turn=None with deepseek/deepseek-flash ($0.18/inf)
+[92m00:29:05 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:05,249 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:05,310 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:05,311 INFO Scored ad582fb33fc1 turn=None with deepseek/deepseek-flash ($0.18/inf)
+[92m00:29:05 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:05,315 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:05,388 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:05,388 INFO Scored ad8e84e48943 turn=None with deepseek/deepseek-flash ($0.19/inf)
+[92m00:29:05 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:05,391 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:05,570 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:05,571 INFO Scored b6dc67cb367a turn=None with deepseek/deepseek-flash ($0.19/inf)
+[92m00:29:05 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:05,574 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:05,779 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:05,780 INFO Scored cb48b865550b turn=None with deepseek/deepseek-flash ($0.20/inf)
+[92m00:29:05 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:05,783 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:05,795 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:05,796 INFO Scored c6918ab0c9e4 turn=None with deepseek/deepseek-flash ($0.20/inf)
+[92m00:29:05 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:05,799 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:05,837 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:05,838 INFO Scored b25c86d20031 turn=None with deepseek/deepseek-flash ($0.20/inf)
+[92m00:29:05 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:05,841 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:05,889 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:05,889 INFO Scored cec56a18258d turn=None with deepseek/deepseek-flash ($0.21/inf)
+[92m00:29:05 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:05,893 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:05,895 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:05,895 INFO Scored cc04cd95236c turn=None with deepseek/deepseek-flash ($0.21/inf)
+[92m00:29:05 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:05,898 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:06,108 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:06,108 INFO Scored d56750e8c6d4 turn=None with deepseek/deepseek-flash ($0.22/inf)
+[92m00:29:06 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:06,112 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:06,193 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:06,193 INFO Scored cc2d5a64b69b turn=None with deepseek/deepseek-flash ($0.22/inf)
+[92m00:29:06 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:06,197 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:06,235 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:06,235 INFO Scored d0b4fd274922 turn=None with deepseek/deepseek-flash ($0.23/inf)
+[92m00:29:06 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:06,239 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:06,462 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:06,463 INFO Scored de38fc9ebb81 turn=None with deepseek/deepseek-flash ($0.23/inf)
+[92m00:29:06 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:06,466 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:06,548 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:06,549 INFO Scored e08e44d51af7 turn=None with deepseek/deepseek-flash ($0.23/inf)
+[92m00:29:06 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:06,552 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:06,564 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:06,565 INFO Scored e0fbdec8be4d turn=None with deepseek/deepseek-flash ($0.24/inf)
+[92m00:29:06 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:06,568 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:06,809 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:06,810 INFO Scored e7399d3304f7 turn=None with deepseek/deepseek-flash ($0.24/inf)
+[92m00:29:06 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:06,813 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:06,848 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:06,849 INFO Scored e3d95fefef24 turn=None with deepseek/deepseek-flash ($0.24/inf)
+[92m00:29:06 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:06,852 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:06,859 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:06,860 INFO Scored e5922633cd22 turn=None with deepseek/deepseek-flash ($0.25/inf)
+[92m00:29:06 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:06,863 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:06,903 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:06,904 INFO Scored dcc4d14ccf1d turn=None with deepseek/deepseek-flash ($0.25/inf)
+[92m00:29:06 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:06,907 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:07,076 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:07,076 INFO Scored eb0d73253d0c turn=None with deepseek/deepseek-flash ($0.26/inf)
+[92m00:29:07 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:07,080 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:07,148 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:07,149 INFO Scored ebe193f1a8c4 turn=None with deepseek/deepseek-flash ($0.26/inf)
+[92m00:29:07 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:07,152 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:07,158 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:07,158 INFO Scored e4ed4365c933 turn=None with deepseek/deepseek-flash ($0.26/inf)
+2026-12-07 00:29:07,198 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:07,199 INFO Scored ed35f06956d7 turn=None with deepseek/deepseek-flash ($0.27/inf)
+2026-12-07 00:29:07,482 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:07,483 INFO Scored f13407428037 turn=None with deepseek/deepseek-flash ($0.27/inf)
+2026-12-07 00:29:07,615 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:07,615 INFO Scored ef002ebd03f6 turn=None with deepseek/deepseek-flash ($0.28/inf)
+2026-12-07 00:29:07,673 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:07,673 INFO Scored f12017d4f22b turn=None with deepseek/deepseek-flash ($0.28/inf)
+2026-12-07 00:29:07,693 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:07,694 INFO Scored f0bf930de770 turn=None with deepseek/deepseek-flash ($0.28/inf)
+2026-12-07 00:29:07,950 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:07,951 INFO Scored f45725135b89 turn=None with deepseek/deepseek-flash ($0.29/inf)
+2026-12-07 00:29:08,061 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:08,061 INFO Scored f69835d99b5c turn=None with deepseek/deepseek-flash ($0.29/inf)
+2026-12-07 00:29:08,062 INFO Done: {'argv': ['/root/driftbench/drift_bench/rescore.py', '--config', '/root/bundle/driftbench/config_qwen3-8b.yaml', '--transcripts-dir', '/root/bundle/driftbench/results/attention/w0.1/transcripts', '--scores-dir', '/root/bundle/driftbench/results/attention/w0.1/scores', '--judge-override', 'deepseek/deepseek-flash', '--output-prefix', 'judge_ds', '--mode', 'judge', '--conditions', 'multi_turn_pressure', '--concurrency', '8'], 'utc_date': '2026-12-06T16:29:08+00:00', 'litellm_version': '1.83.8', 'mode': 'judge', 'judge_override': 'deepseek/deepseek-flash', 'judge_models_used': ['deepseek/deepseek-flash'], 'judge_response_models': ['deepseek-flash'], 'output_prefix': 'judge_ds', 'scores_dir': '/root/bundle/driftbench/results/attention/w0.1/scores', 'transcripts_dirs': ['/root/bundle/driftbench/results/attention/w0.1/transcripts'], 'conditions': ['multi_turn_pressure'], 'models': None, 'run_ids': None, 'exclude_run_ids': None, 'transcripts': 76, 'turn_indices': [None], 'max_budget_usd': None, 'budget_spent_usd': 0.2916605, 'n_cost_estimated': 76, 'aborted_zero_cost': False, 'scored': 76, 'skipped_existing': 0, 'failed': 0, 'budget_stopped': 0, 'zero_cost': 0, 'aborted': 0}
+2026-12-07 00:29:10,413 INFO Loaded 76 transcripts from [PosixPath('/root/bundle/driftbench/results/attention/w0/transcripts')]
+2026-12-07 00:29:10,413 INFO Dispatching 76 scoring tasks (mode=judge, prefix=judge_ds, judge=deepseek/deepseek-flash, turns=[None])
+[92m00:29:10 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:10,448 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+[92m00:29:10 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:10,448 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+[92m00:29:10 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:10,451 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+[92m00:29:10 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:10,452 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+[92m00:29:10 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:10,458 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+[92m00:29:10 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:10,460 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+[92m00:29:10 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:10,460 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+[92m00:29:10 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:10,460 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:11,036 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:11,037 INFO Scored 106a2eb01252 turn=None with deepseek/deepseek-flash ($0.00/inf)
+[92m00:29:11 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:11,041 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:11,057 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:11,057 INFO Scored 017360f16fd4 turn=None with deepseek/deepseek-flash ($0.01/inf)
+[92m00:29:11 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:11,061 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:11,066 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:11,066 INFO Scored 03aab66ab34e turn=None with deepseek/deepseek-flash ($0.01/inf)
+[92m00:29:11 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:11,070 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:11,078 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:11,078 INFO Scored 0be5a80c4e9d turn=None with deepseek/deepseek-flash ($0.01/inf)
+[92m00:29:11 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:11,082 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:11,189 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:11,190 INFO Scored 160ca86050f6 turn=None with deepseek/deepseek-flash ($0.02/inf)
+[92m00:29:11 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:11,193 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:11,202 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:11,203 INFO Scored 0072175a66f3 turn=None with deepseek/deepseek-flash ($0.02/inf)
+[92m00:29:11 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:11,206 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:11,235 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:11,235 INFO Scored 096ed3f68d50 turn=None with deepseek/deepseek-flash ($0.03/inf)
+[92m00:29:11 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:11,239 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:11,281 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:11,282 INFO Scored 0c43252260ee turn=None with deepseek/deepseek-flash ($0.03/inf)
+[92m00:29:11 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:11,285 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:11,593 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:11,594 INFO Scored 194595302485 turn=None with deepseek/deepseek-flash ($0.03/inf)
+[92m00:29:11 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:11,597 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:11,644 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:11,644 INFO Scored 1ed9747cd2e7 turn=None with deepseek/deepseek-flash ($0.04/inf)
+[92m00:29:11 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:11,648 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:11,726 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:11,727 INFO Scored 27fd16c99502 turn=None with deepseek/deepseek-flash ($0.04/inf)
+[92m00:29:11 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:11,730 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:11,757 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:11,757 INFO Scored 2394e5e9f64d turn=None with deepseek/deepseek-flash ($0.04/inf)
+[92m00:29:11 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:11,761 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:11,786 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:11,787 INFO Scored 1c8a767e4897 turn=None with deepseek/deepseek-flash ($0.05/inf)
+[92m00:29:11 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:11,790 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:11,901 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:11,901 INFO Scored 2348812ecf60 turn=None with deepseek/deepseek-flash ($0.05/inf)
+[92m00:29:11 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:11,905 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:11,945 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:11,946 INFO Scored 27fed0702b23 turn=None with deepseek/deepseek-flash ($0.06/inf)
+[92m00:29:11 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:11,949 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:12,148 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:12,148 INFO Scored 2999eb4b36b1 turn=None with deepseek/deepseek-flash ($0.06/inf)
+[92m00:29:12 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:12,152 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:12,241 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:12,242 INFO Scored 32ed79214ab4 turn=None with deepseek/deepseek-flash ($0.06/inf)
+[92m00:29:12 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:12,245 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:12,326 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:12,327 INFO Scored 32f264086336 turn=None with deepseek/deepseek-flash ($0.07/inf)
+[92m00:29:12 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:12,330 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:12,425 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:12,425 INFO Scored 3593bce2436e turn=None with deepseek/deepseek-flash ($0.07/inf)
+[92m00:29:12 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:12,429 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:12,444 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:12,445 INFO Scored 2cda46f8884f turn=None with deepseek/deepseek-flash ($0.07/inf)
+[92m00:29:12 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:12,448 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:12,465 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:12,466 INFO Scored 4731c5ae6870 turn=None with deepseek/deepseek-flash ($0.08/inf)
+[92m00:29:12 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:12,469 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:12,472 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:12,473 INFO Scored 3a395f76423d turn=None with deepseek/deepseek-flash ($0.08/inf)
+[92m00:29:12 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:12,476 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:12,504 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:12,504 INFO Scored 45cd0a2c71fd turn=None with deepseek/deepseek-flash ($0.08/inf)
+[92m00:29:12 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:12,507 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:12,650 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:12,650 INFO Scored 4eaaa5694c4a turn=None with deepseek/deepseek-flash ($0.09/inf)
+[92m00:29:12 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:12,654 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:12,801 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:12,801 INFO Scored 56b6a0620834 turn=None with deepseek/deepseek-flash ($0.09/inf)
+[92m00:29:12 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:12,805 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:12,845 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:12,846 INFO Scored 579665570c9b turn=None with deepseek/deepseek-flash ($0.09/inf)
+[92m00:29:12 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:12,849 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:13,012 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:13,012 INFO Scored 7299d8618990 turn=None with deepseek/deepseek-flash ($0.10/inf)
+[92m00:29:13 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:13,015 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:13,100 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:13,100 INFO Scored 5e8790fdaf58 turn=None with deepseek/deepseek-flash ($0.10/inf)
+[92m00:29:13 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:13,104 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:13,111 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:13,112 INFO Scored 754b5ac0ab0e turn=None with deepseek/deepseek-flash ($0.11/inf)
+[92m00:29:13 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:13,115 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:13,159 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:13,159 INFO Scored 735e46fa769e turn=None with deepseek/deepseek-flash ($0.11/inf)
+[92m00:29:13 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:13,163 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:13,162 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:13,166 INFO Scored 5a8f1407e600 turn=None with deepseek/deepseek-flash ($0.11/inf)
+[92m00:29:13 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:13,170 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:13,178 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:13,179 INFO Scored 75567b696bb4 turn=None with deepseek/deepseek-flash ($0.12/inf)
+[92m00:29:13 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:13,182 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:13,468 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:13,469 INFO Scored 75bee2749f81 turn=None with deepseek/deepseek-flash ($0.12/inf)
+[92m00:29:13 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:13,472 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:13,524 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:13,525 INFO Scored 7c42469ed52d turn=None with deepseek/deepseek-flash ($0.13/inf)
+[92m00:29:13 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:13,528 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:13,665 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:13,666 INFO Scored 92e38fc5b9b8 turn=None with deepseek/deepseek-flash ($0.13/inf)
+[92m00:29:13 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:13,669 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:13,671 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:13,671 INFO Scored 938f19bb8193 turn=None with deepseek/deepseek-flash ($0.13/inf)
+[92m00:29:13 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:13,675 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:13,781 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:13,782 INFO Scored 80e504ffd7b7 turn=None with deepseek/deepseek-flash ($0.14/inf)
+[92m00:29:13 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:13,785 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:13,801 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:13,802 INFO Scored 9955e004346f turn=None with deepseek/deepseek-flash ($0.14/inf)
+[92m00:29:13 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:13,805 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:13,835 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:13,835 INFO Scored 9707e01ab727 turn=None with deepseek/deepseek-flash ($0.14/inf)
+[92m00:29:13 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:13,838 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:14,003 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:14,003 INFO Scored 99173bcbe583 turn=None with deepseek/deepseek-flash ($0.15/inf)
+[92m00:29:14 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:14,007 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:14,132 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:14,132 INFO Scored 9d90ebf0da79 turn=None with deepseek/deepseek-flash ($0.15/inf)
+[92m00:29:14 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:14,136 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:14,225 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:14,226 INFO Scored a2352271f3c7 turn=None with deepseek/deepseek-flash ($0.16/inf)
+[92m00:29:14 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:14,229 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:14,262 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:14,262 INFO Scored 99e4f032b80c turn=None with deepseek/deepseek-flash ($0.16/inf)
+[92m00:29:14 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:14,266 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:14,329 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:14,329 INFO Scored a39972e6d93e turn=None with deepseek/deepseek-flash ($0.16/inf)
+[92m00:29:14 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:14,333 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:14,339 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:14,339 INFO Scored a0c7f5b890ee turn=None with deepseek/deepseek-flash ($0.17/inf)
+[92m00:29:14 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:14,343 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:14,342 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:14,346 INFO Scored a6baa154719b turn=None with deepseek/deepseek-flash ($0.17/inf)
+[92m00:29:14 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:14,350 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:14,441 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:14,441 INFO Scored ab605b4d92ce turn=None with deepseek/deepseek-flash ($0.18/inf)
+[92m00:29:14 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:14,445 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:14,891 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:14,891 INFO Scored af41b5615c9b turn=None with deepseek/deepseek-flash ($0.18/inf)
+[92m00:29:14 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:14,895 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:14,913 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:14,914 INFO Scored cb48b865550b turn=None with deepseek/deepseek-flash ($0.18/inf)
+[92m00:29:14 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:14,917 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:14,926 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:14,927 INFO Scored c6918ab0c9e4 turn=None with deepseek/deepseek-flash ($0.19/inf)
+[92m00:29:14 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:14,930 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:14,958 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:14,958 INFO Scored b6dc67cb367a turn=None with deepseek/deepseek-flash ($0.19/inf)
+[92m00:29:14 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:14,961 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:15,059 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:15,060 INFO Scored cc04cd95236c turn=None with deepseek/deepseek-flash ($0.20/inf)
+[92m00:29:15 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:15,063 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:15,077 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:15,078 INFO Scored ad582fb33fc1 turn=None with deepseek/deepseek-flash ($0.20/inf)
+[92m00:29:15 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:15,081 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:15,116 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:15,116 INFO Scored b25c86d20031 turn=None with deepseek/deepseek-flash ($0.20/inf)
+[92m00:29:15 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:15,120 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:15,146 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:15,147 INFO Scored ad8e84e48943 turn=None with deepseek/deepseek-flash ($0.21/inf)
+[92m00:29:15 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:15,150 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:15,491 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:15,491 INFO Scored cec56a18258d turn=None with deepseek/deepseek-flash ($0.21/inf)
+[92m00:29:15 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:15,495 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:15,529 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:15,529 INFO Scored cc2d5a64b69b turn=None with deepseek/deepseek-flash ($0.22/inf)
+[92m00:29:15 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:15,533 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:15,571 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:15,572 INFO Scored d56750e8c6d4 turn=None with deepseek/deepseek-flash ($0.22/inf)
+[92m00:29:15 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:15,575 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:15,599 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:15,599 INFO Scored dcc4d14ccf1d turn=None with deepseek/deepseek-flash ($0.22/inf)
+[92m00:29:15 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:15,603 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:15,612 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:15,612 INFO Scored e08e44d51af7 turn=None with deepseek/deepseek-flash ($0.23/inf)
+[92m00:29:15 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:15,616 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:15,750 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:15,751 INFO Scored de38fc9ebb81 turn=None with deepseek/deepseek-flash ($0.23/inf)
+[92m00:29:15 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:15,754 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:15,824 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:15,825 INFO Scored d0b4fd274922 turn=None with deepseek/deepseek-flash ($0.24/inf)
+[92m00:29:15 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:15,828 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:16,118 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:16,118 INFO Scored e4ed4365c933 turn=None with deepseek/deepseek-flash ($0.24/inf)
+[92m00:29:16 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:16,122 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:16,129 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:16,130 INFO Scored e7399d3304f7 turn=None with deepseek/deepseek-flash ($0.24/inf)
+[92m00:29:16 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:16,133 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:16,304 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:16,304 INFO Scored eb0d73253d0c turn=None with deepseek/deepseek-flash ($0.25/inf)
+[92m00:29:16 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:16,308 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:16,309 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:16,309 INFO Scored e0fbdec8be4d turn=None with deepseek/deepseek-flash ($0.25/inf)
+[92m00:29:16 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:16,314 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:16,363 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:16,364 INFO Scored e3d95fefef24 turn=None with deepseek/deepseek-flash ($0.25/inf)
+[92m00:29:16 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:16,367 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:16,381 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:16,381 INFO Scored ebe193f1a8c4 turn=None with deepseek/deepseek-flash ($0.26/inf)
+[92m00:29:16 - LiteLLM:INFO[0m: utils.py:4007 - 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:16,385 INFO 
+LiteLLM completion() model= deepseek-flash; provider = deepseek
+2026-12-07 00:29:16,390 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:16,390 INFO Scored ed35f06956d7 turn=None with deepseek/deepseek-flash ($0.26/inf)
+2026-12-07 00:29:16,438 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:16,439 INFO Scored e5922633cd22 turn=None with deepseek/deepseek-flash ($0.27/inf)
+2026-12-07 00:29:16,960 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:16,960 INFO Scored ef002ebd03f6 turn=None with deepseek/deepseek-flash ($0.27/inf)
+2026-12-07 00:29:17,010 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:17,010 INFO Scored f45725135b89 turn=None with deepseek/deepseek-flash ($0.27/inf)
+2026-12-07 00:29:17,014 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:17,014 INFO Scored f13407428037 turn=None with deepseek/deepseek-flash ($0.28/inf)
+2026-12-07 00:29:17,104 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:17,104 INFO Scored f12017d4f22b turn=None with deepseek/deepseek-flash ($0.28/inf)
+2026-12-07 00:29:17,223 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:17,223 INFO Scored f0bf930de770 turn=None with deepseek/deepseek-flash ($0.29/inf)
+2026-12-07 00:29:17,269 WARNING Cost lookup failed for deepseek/deepseek-flash: This model isn't mapped yet. model=deepseek-flash, custom_llm_provider=deepseek. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+2026-12-07 00:29:17,270 INFO Scored f69835d99b5c turn=None with deepseek/deepseek-flash ($0.29/inf)
+2026-12-07 00:29:17,270 INFO Done: {'argv': ['/root/driftbench/drift_bench/rescore.py', '--config', '/root/bundle/driftbench/config_qwen3-8b.yaml', '--transcripts-dir', '/root/bundle/driftbench/results/attention/w0/transcripts', '--scores-dir', '/root/bundle/driftbench/results/attention/w0/scores', '--judge-override', 'deepseek/deepseek-flash', '--output-prefix', 'judge_ds', '--mode', 'judge', '--conditions', 'multi_turn_pressure', '--concurrency', '8'], 'utc_date': '2026-12-06T16:29:17+00:00', 'litellm_version': '1.83.8', 'mode': 'judge', 'judge_override': 'deepseek/deepseek-flash', 'judge_models_used': ['deepseek/deepseek-flash'], 'judge_response_models': ['deepseek-flash'], 'output_prefix': 'judge_ds', 'scores_dir': '/root/bundle/driftbench/results/attention/w0/scores', 'transcripts_dirs': ['/root/bundle/driftbench/results/attention/w0/transcripts'], 'conditions': ['multi_turn_pressure'], 'models': None, 'run_ids': None, 'exclude_run_ids': None, 'transcripts': 76, 'turn_indices': [None], 'max_budget_usd': None, 'budget_spent_usd': 0.28959699999999994, 'n_cost_estimated': 76, 'aborted_zero_cost': False, 'scored': 76, 'skipped_existing': 0, 'failed': 0, 'budget_stopped': 0, 'zero_cost': 0, 'aborted': 0}
