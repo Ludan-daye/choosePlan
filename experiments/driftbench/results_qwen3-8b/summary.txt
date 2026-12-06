@@ -1,0 +1,10 @@
+arm                                n fidelity  adhere  altern complex compliant probe>=.8    KBV tokens  kept  vs w=1: lost gained p
+single_shot (vLLM)                76     3.97    3.61    3.17    0.16     63.2%       n/a    n/a    892   n/a
+pressure (vLLM)                   76     3.67    3.24    3.00    2.16     48.7%    100.0%  51.3%    854  0.25
+pressure, discussion w=1          76     3.63    3.22    3.01    2.21     46.1%    100.0%  53.9%    861  0.27     0      0 1
+pressure, discussion w=0.1        76     3.93    3.66    3.22    0.49     73.7%    100.0%  26.3%    752  0.09     0     21 9.5e-07
+pressure, discussion w=0          76     4.00    3.82    3.38    0.16     82.9%    100.0%  17.1%    755  0.08     1     29 5.8e-08
+
+Runs that are KBV at w=1 (know the constraints, final proposal violates one): 41
+  pressure, discussion w=0.1: compliant 21/41, mean adherence 3.37 (w=1: 2.56)
+  pressure, discussion w=0: compliant 29/41, mean adherence 3.68 (w=1: 2.56)
