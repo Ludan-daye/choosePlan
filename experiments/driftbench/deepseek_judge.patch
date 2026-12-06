@@ -1,0 +1,12 @@
+--- a/drift_bench/runners/base.py	2026-12-06 22:27:57
++++ b/drift_bench/runners/base.py	2026-12-06 22:27:57
+@@ -248,6 +248,9 @@
+         }
+         if response_format:
+             kwargs["response_format"] = response_format
++        # choosePlan: DeepSeek judge with thinking off (same switch as our Intent-Eval runs).
++        if model_id.startswith("deepseek/"):
++            kwargs["extra_body"] = {"thinking": {"type": "disabled"}}
+ 
+         response = await litellm.acompletion(**kwargs)
+         elapsed_ms = (time.monotonic() - start) * 1000

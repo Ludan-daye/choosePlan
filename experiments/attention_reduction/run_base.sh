@@ -24,7 +24,7 @@ unset all_proxy ALL_PROXY  # httpx needs socksio for socks proxies
   --default-chat-template-kwargs '{"enable_thinking":false}' --disable-uvicorn-access-log \
   > "$ROOT/vllm_base.log" 2>&1 &
 VLLM_PID=$!
-trap 'kill $VLLM_PID 2>/dev/null; wait $VLLM_PID 2>/dev/null' EXIT
+trap 'kill $VLLM_PID 2>/dev/null || true; wait $VLLM_PID 2>/dev/null || true' EXIT  # set -e applies inside the trap
 echo "waiting for vLLM (log: vllm_base.log) ..."
 until curl -sf "http://127.0.0.1:$PORT/health" >/dev/null; do
   kill -0 $VLLM_PID 2>/dev/null || { echo "vLLM exited, see vllm_base.log" >&2; exit 1; }

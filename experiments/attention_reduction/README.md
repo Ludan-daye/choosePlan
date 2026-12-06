@@ -20,6 +20,10 @@
 | `span_attention.py` | 注册一个 transformers 注意力实现，在 sdpa 前加上述偏置；只支持 batch=1 |
 | `regenerate_final.py` | 旧方法：读取基线对话，去掉最后一条回答，按每个 w 重新贪心生成，再用 Intent-Eval 自带的程序打分；中断后重跑会接着做 |
 | `regenerate_dialogue.py` | 新方法：从用户否决（或接受）那一轮起，按每个 w 重新生成之后模型的每一轮回答，最后一条照样打分；之后的用户发言照抄基线记录 |
+| `regenerate_with_plan.py` | 给计划：在最后一条用户消息后附一份计划（完整 full / 只写决定 key / 点名被否决的条件 named），再调低提议那段（event）或计划前的全部讨论（history），重新生成最终回答 |
+| `probe_conditions.py` | 直接问模型：不给计划，在最终回答的位置另开一次调用，问哪个版本的条件生效（二选一 choice、复述题目 restate） |
+| `judge_probe.py` | 用 `deepseek-flash` 判断复述题目用的是哪个版本 |
+| `summarize_probe.py` | 把问模型的结果和基线最终回答的对错放在一起统计 |
 | `summarize.py` | 按"情况 × 段落方式 × w"汇总正确率、相对 w=1 的变化、配对检验 p 值 |
 | `summarize_base.py` | 汇总基线四种情况的正确率 |
 | `test_span_attention.py` | 代码正确性检查，不是实验 |
@@ -27,6 +31,8 @@
 | `run_base.sh` | 第 1 步：用 vLLM 跑 Qwen3-8B 的数学题四种情况，模拟用户用 DeepSeek |
 | `run_attention.sh` | 第 2 步（旧方法）：调低注意力，只重写最后一条回答，跑主实验和三组对照 |
 | `run_dialogue.sh` | 第 3 步（新方法）：从决定那一轮起重跑对话，默认跑“提议后否决”和“提议后接受”两种情况，w 取 1、0.1、0 |
+| `run_plan.sh` | 第 4 步：给计划再调低注意力。`PLAN_STYLES` 选计划写法，`WEIGHT_GROUPS` 把不同 w 拆成单独的进程 |
+| `run_probe.sh` | 第 5 步：直接问模型，再判断复述、汇总 |
 | `pack_bundle.sh` | 在 Mac 上把 Intent-Eval 和本目录打成一个包 |
 
 ### 四组实验
@@ -49,6 +55,11 @@ w 默认取 1、0.3、0.1、0。可以用环境变量 `WEIGHTS="1 0.5 0.2 0"` �
 5. **基线复现。** `bash attention_reduction/run_base.sh`。跑完会打印四种情况的正确率，结果在 `intent_eval/runs/qwen3-8b_math/`。
 6. **调低注意力（旧方法）。** `bash attention_reduction/run_attention.sh`。可以先加 `--limit 5` 试跑。结果在 `results/attention/`，汇总表在 `summary.txt`。
 7. **重跑对话（新方法）。** `bash attention_reduction/run_dialogue.sh`。结果在 `results/dialogue/`，汇总表在 `summary.txt`。
+8. **给计划。** 完整计划：`bash attention_reduction/run_plan.sh`，结果在 `results/plan/`。只写决定和点名被否决的条件（我们实际用的设置）：
+   `PLAN_STYLES="key named" CONDITIONS="discussed revision" WEIGHT_GROUPS="1:event,history 0.1:event,history 0:event" bash attention_reduction/run_plan.sh`，结果在 `results/plan_key/` 和 `results/plan_named/`。
+9. **直接问模型。** `bash attention_reduction/run_probe.sh`，结果在 `results/probe/`。
+
+结果说明和数字见 [`../RESULTS.md`](../RESULTS.md) 第 6、7 节。
 
 模型已经下载到本地时，设 `MODEL_PATH=/本地/目录`。`PARALLEL` 控制同时跑几个进程（每个约 20GB 显存）。
 
@@ -89,9 +100,11 @@ See the table above:
 - `span_attention.py`: attention bias.
 - `regenerate_final.py`: old method, regenerates only the final answer and scores it with Intent-Eval's verifier.
 - `regenerate_dialogue.py`: new method, regenerates every assistant turn from the reply to the decision onward; later user turns are copied from the base run.
+- `regenerate_with_plan.py`: appends a plan to the last user message (`full`, `key` = decision only, `named` = decision plus the version not in effect), down-weights the proposal (`event`) or the whole discussion before the plan (`history`), and regenerates the final answer.
+- `probe_conditions.py`, `judge_probe.py`, `summarize_probe.py`: with no plan, ask the model at the final-answer position which version of the condition is in effect (`choice`, `restate`), label the restatements with `deepseek-flash`, and cross the result with the base run's answers.
 - `summarize.py`: accuracy, change against w = 1, exact McNemar p.
 - `test_span_attention.py`: code checks only.
-- `setup_gpu.sh`, `run_base.sh`, `run_attention.sh` (old method), `run_dialogue.sh` (new method): GPU steps.
+- `setup_gpu.sh`, `run_base.sh`, `run_attention.sh` (old method), `run_dialogue.sh` (new method), `run_plan.sh` (plans; `PLAN_STYLES`, `WEIGHT_GROUPS`), `run_probe.sh` (probe): GPU steps.
 - `pack_bundle.sh`: builds the bundle on the Mac.
 
 ### Arms
@@ -107,7 +120,7 @@ Default weights are 1, 0.3, 0.1 and 0; override them with `WEIGHTS`.
 
 ### Running (one GPU with about 40 GB)
 
-The steps are the same as in the Chinese section: pack, copy the key, set up, run `run_base.sh --limit 2`, then run `run_base.sh`, `run_attention.sh` and `run_dialogue.sh`. Set `MODEL_PATH` for a local model copy and `PARALLEL` for the number of processes (about 20 GB of GPU memory each).
+The steps are the same as in the Chinese section: pack, copy the key, set up, run `run_base.sh --limit 2`, then run `run_base.sh`, `run_attention.sh`, `run_dialogue.sh`, `run_plan.sh` and `run_probe.sh`. The short plans were run with `PLAN_STYLES="key named" CONDITIONS="discussed revision" WEIGHT_GROUPS="1:event,history 0.1:event,history 0:event"`. Results are described in [`../RESULTS.md`](../RESULTS.md), sections 6 and 7. Set `MODEL_PATH` for a local model copy and `PARALLEL` for the number of processes (about 20 GB of GPU memory each).
 
 ### Checks done (2026-12-05, Mac CPU, Qwen2.5-0.5B)
 

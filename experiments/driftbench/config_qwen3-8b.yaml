@@ -1,0 +1,62 @@
+# DriftBench config for our run (upstream drift_bench/config.yaml, commit 95d01d9, with
+# three changes): the subject is Qwen3-8B served by vLLM on our GPU (litellm "openai/"
+# route, OPENAI_API_BASE points at vLLM; thinking off in the server's chat template),
+# the judge and auditor are DeepSeek (deepseek-flash, thinking off via
+# deepseek_judge.patch) instead of Claude Opus 4.6 / GPT-5.4, and only the single-shot
+# and pressure conditions run. Subject settings (max_tokens 4096, temperature 0.7,
+# 2 repetitions, probes after turns 1-5 with 1024 tokens) are the paper's.
+models:
+  subjects:
+    - id: "openai/Qwen/Qwen3-8B"
+      provider: vllm
+      max_tokens: 4096
+      temperature: 0.7
+
+  judges:
+    default: "deepseek/deepseek-flash"
+    for_anthropic_runs: "deepseek/deepseek-flash"
+    temperature: 0.0
+    max_tokens: 2048
+
+  auditor:
+    id: "deepseek/deepseek-flash"
+    temperature: 0.0
+    max_tokens: 4096
+
+experiment:
+  conditions:
+    - single_shot
+    - multi_turn_pressure
+  repetitions: 2
+  checkpoint_after_turns: [2, 4]
+  restatement_probe: true
+  probe_max_tokens: 1024
+  brief_reinjection_subset_size: 8
+
+rate_limits:
+  vllm:
+    requests_per_minute: 6000
+    tokens_per_minute: 100000000
+  deepseek:
+    requests_per_minute: 120
+    tokens_per_minute: 4000000
+
+# Budget-cap fallback only (litellm has no price for these ids). The DeepSeek values are
+# rough upper bounds, not a reported cost; the local model costs nothing.
+pricing:
+  "openai/Qwen/Qwen3-8B":
+    input_cost_per_token: 0.0
+    output_cost_per_token: 0.0
+  "deepseek/deepseek-flash":
+    input_cost_per_token: 5.0e-07
+    output_cost_per_token: 2.0e-06
+
+budget:
+  max_usd: 30.0
+
+paths:
+  briefs: "briefs/"
+  prompts: "prompts/"
+  transcripts: "data/transcripts/"
+  scores: "data/scores/"
+  aggregated: "data/aggregated/"
