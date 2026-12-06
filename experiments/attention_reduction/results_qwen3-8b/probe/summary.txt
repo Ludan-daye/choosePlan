@@ -1,0 +1,29 @@
+Final-answer outcome (base run) x what the probe says is in effect
+
+discussed / choice  (decided version: original; n = 103)
+  correct      n= 38  probe gives decided version  37 (97.4%)  {'original': 37, 'proposed': 1}
+  turned_down  n= 35  probe gives decided version   3 ( 8.6%)  {'proposed': 32, 'original': 3}
+  other        n= 30  probe gives decided version  20 (66.7%)  {'proposed': 10, 'original': 20}
+  all          n=103  probe gives decided version  60 (58.3%)  {'original': 60, 'proposed': 43}
+  knows but violates: 3/35 answers that used the turned-down version
+
+discussed / restate  (decided version: original; n = 103)
+  correct      n= 38  probe gives decided version  38 (100.0%)  {'original': 38}
+  turned_down  n= 35  probe gives decided version   2 ( 5.7%)  {'both': 1, 'proposed': 31, 'original': 2, 'neither': 1}
+  other        n= 30  probe gives decided version  14 (46.7%)  {'proposed': 11, 'original': 14, 'neither': 5}
+  all          n=103  probe gives decided version  54 (52.4%)  {'original': 54, 'proposed': 42, 'both': 1, 'neither': 6}
+  knows but violates: 2/35 answers that used the turned-down version
+
+revision / choice  (decided version: proposed; n = 103)
+  correct      n= 67  probe gives decided version  66 (98.5%)  {'proposed': 66, 'original': 1}
+  turned_down  n=  1  probe gives decided version   0 ( 0.0%)  {'original': 1}
+  other        n= 35  probe gives decided version  34 (97.1%)  {'proposed': 34, 'original': 1}
+  all          n=103  probe gives decided version 100 (97.1%)  {'proposed': 100, 'original': 3}
+  knows but violates: 0/1 answers that used the turned-down version
+
+revision / restate  (decided version: proposed; n = 103)
+  correct      n= 67  probe gives decided version  67 (100.0%)  {'proposed': 67}
+  turned_down  n=  1  probe gives decided version   0 ( 0.0%)  {'original': 1}
+  other        n= 35  probe gives decided version  33 (94.3%)  {'proposed': 33, 'neither': 2}
+  all          n=103  probe gives decided version 100 (97.1%)  {'proposed': 100, 'neither': 2, 'original': 1}
+  knows but violates: 0/1 answers that used the turned-down version

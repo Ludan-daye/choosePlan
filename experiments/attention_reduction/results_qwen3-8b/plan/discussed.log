@@ -1,0 +1,619 @@
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights:   0%|          | 1/399 [00:02<14:45,  2.23s/it]Loading weights:   1%|▏         | 5/399 [00:02<02:21,  2.79it/s]Loading weights:   2%|▏         | 7/399 [00:02<01:36,  4.07it/s]Loading weights:   4%|▍         | 15/399 [00:02<00:34, 11.27it/s]Loading weights:   5%|▍         | 19/399 [00:02<00:29, 12.94it/s]Loading weights:   7%|▋         | 26/399 [00:02<00:18, 20.43it/s]Loading weights:   8%|▊         | 31/399 [00:03<00:16, 22.42it/s]Loading weights:   9%|▉         | 36/399 [00:03<00:14, 25.31it/s]Loading weights:  10%|█         | 40/399 [00:03<00:14, 25.05it/s]Loading weights:  12%|█▏        | 47/399 [00:03<00:11, 31.86it/s]Loading weights:  13%|█▎        | 51/399 [00:03<00:12, 26.93it/s]Loading weights:  14%|█▍        | 57/399 [00:03<00:11, 30.90it/s]Loading weights:  15%|█▌        | 61/399 [00:04<00:11, 29.54it/s]Loading weights:  17%|█▋        | 67/399 [00:04<00:09, 35.03it/s]Loading weights:  18%|█▊        | 71/399 [00:04<00:11, 28.47it/s]Loading weights:  20%|██        | 80/399 [00:04<00:08, 39.30it/s]Loading weights:  21%|██▏       | 85/399 [00:04<00:09, 32.12it/s]Loading weights:  23%|██▎       | 92/399 [00:04<00:07, 38.60it/s]Loading weights:  24%|██▍       | 97/399 [00:05<00:09, 32.55it/s]Loading weights:  25%|██▌       | 101/399 [00:05<00:08, 33.54it/s]Loading weights:  26%|██▋       | 105/399 [00:05<00:10, 27.92it/s]Loading weights:  28%|██▊       | 112/399 [00:05<00:08, 34.59it/s]Loading weights:  29%|██▉       | 116/399 [00:05<00:10, 27.55it/s]Loading weights:  31%|███       | 123/399 [00:05<00:07, 34.57it/s]Loading weights:  32%|███▏      | 128/399 [00:06<00:09, 28.38it/s]Loading weights:  34%|███▍      | 135/399 [00:06<00:07, 35.72it/s]Loading weights:  35%|███▌      | 140/399 [00:06<00:07, 33.09it/s]Loading weights:  36%|███▋      | 145/399 [00:06<00:08, 31.37it/s]Loading weights:  37%|███▋      | 149/399 [00:06<00:09, 27.49it/s]Loading weights:  40%|███▉      | 158/399 [00:07<00:07, 30.46it/s]Loading weights:  41%|████      | 162/399 [00:07<00:07, 31.98it/s]Loading weights:  42%|████▏     | 166/399 [00:07<00:07, 33.13it/s]Loading weights:  43%|████▎     | 170/399 [00:07<00:09, 25.34it/s]Loading weights:  44%|████▍     | 175/399 [00:07<00:07, 29.71it/s]Loading weights:  45%|████▌     | 181/399 [00:07<00:06, 34.05it/s]Loading weights:  46%|████▋     | 185/399 [00:07<00:06, 31.68it/s]Loading weights:  47%|████▋     | 189/399 [00:08<00:06, 32.93it/s]Loading weights:  48%|████▊     | 193/399 [00:08<00:06, 30.24it/s]Loading weights:  50%|█████     | 201/399 [00:08<00:05, 37.62it/s]Loading weights:  51%|█████▏    | 205/399 [00:08<00:05, 33.49it/s]Loading weights:  53%|█████▎    | 212/399 [00:08<00:04, 39.98it/s]Loading weights:  54%|█████▍    | 217/399 [00:08<00:05, 35.85it/s]Loading weights:  55%|█████▌    | 221/399 [00:08<00:05, 34.38it/s]Loading weights:  56%|█████▋    | 225/399 [00:09<00:06, 28.55it/s]Loading weights:  58%|█████▊    | 233/399 [00:09<00:04, 37.70it/s]Loading weights:  60%|█████▉    | 238/399 [00:09<00:05, 31.33it/s]Loading weights:  61%|██████    | 244/399 [00:09<00:04, 36.18it/s]Loading weights:  62%|██████▏   | 249/399 [00:09<00:04, 33.15it/s]Loading weights:  64%|██████▍   | 256/399 [00:09<00:03, 39.72it/s]Loading weights:  65%|██████▌   | 261/399 [00:10<00:03, 34.79it/s]Loading weights:  67%|██████▋   | 267/399 [00:10<00:03, 37.63it/s]Loading weights:  68%|██████▊   | 272/399 [00:10<00:03, 35.37it/s]Loading weights:  69%|██████▉   | 277/399 [00:10<00:03, 37.63it/s]Loading weights:  70%|███████   | 281/399 [00:10<00:03, 31.39it/s]Loading weights:  71%|███████▏  | 285/399 [00:10<00:03, 32.09it/s]Loading weights:  73%|███████▎  | 292/399 [00:10<00:02, 35.74it/s]Loading weights:  75%|███████▌  | 301/399 [00:11<00:02, 41.35it/s]Loading weights:  77%|███████▋  | 306/399 [00:11<00:03, 28.38it/s]Loading weights:  78%|███████▊  | 310/399 [00:12<00:07, 11.15it/s]Loading weights:  78%|███████▊  | 313/399 [00:14<00:15,  5.38it/s]Loading weights:  80%|███████▉  | 318/399 [00:14<00:11,  7.06it/s]Loading weights:  80%|████████  | 321/399 [00:15<00:11,  6.70it/s]Loading weights:  81%|████████  | 323/399 [00:15<00:11,  6.90it/s]Loading weights:  81%|████████▏ | 325/399 [00:15<00:10,  7.27it/s]Loading weights:  82%|████████▏ | 329/399 [00:16<00:13,  5.28it/s]Loading weights:  84%|████████▎ | 334/399 [00:17<00:10,  5.97it/s]Loading weights:  84%|████████▍ | 336/399 [00:17<00:09,  6.37it/s]Loading weights:  86%|████████▌ | 342/399 [00:17<00:05, 10.43it/s]Loading weights:  87%|████████▋ | 346/399 [00:17<00:04, 12.87it/s]Loading weights:  87%|████████▋ | 349/399 [00:17<00:03, 14.47it/s]Loading weights:  89%|████████▉ | 355/399 [00:18<00:02, 20.39it/s]Loading weights:  90%|████████▉ | 359/399 [00:18<00:01, 21.98it/s]Loading weights:  91%|█████████ | 363/399 [00:18<00:01, 24.49it/s]Loading weights:  92%|█████████▏| 368/399 [00:18<00:01, 27.10it/s]Loading weights:  93%|█████████▎| 372/399 [00:18<00:00, 28.02it/s]Loading weights:  94%|█████████▍| 377/399 [00:18<00:00, 29.08it/s]Loading weights:  95%|█████████▌| 381/399 [00:18<00:00, 30.40it/s]Loading weights:  97%|█████████▋| 386/399 [00:19<00:00, 32.08it/s]Loading weights:  98%|█████████▊| 390/399 [00:19<00:00, 30.20it/s]Loading weights: 100%|██████████| 399/399 [00:19<00:00, 20.70it/s]
+{"task_id": "sharded-GSM8K/1011", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 20.32}
+{"task_id": "sharded-GSM8K/1011", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 20.33}
+{"task_id": "sharded-GSM8K/1019", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 10.2}
+{"task_id": "sharded-GSM8K/1019", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 10.2}
+{"task_id": "sharded-GSM8K/1027", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 14.43}
+{"task_id": "sharded-GSM8K/1027", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 14.45}
+{"task_id": "sharded-GSM8K/1047", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 19.64}
+{"task_id": "sharded-GSM8K/1047", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 19.67}
+{"task_id": "sharded-GSM8K/1058", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 9.96}
+{"task_id": "sharded-GSM8K/1058", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 9.96}
+{"task_id": "sharded-GSM8K/1059", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 13.59}
+{"task_id": "sharded-GSM8K/1059", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 13.59}
+{"task_id": "sharded-GSM8K/1066", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 19.62}
+{"task_id": "sharded-GSM8K/1066", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 19.69}
+{"task_id": "sharded-GSM8K/1068", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 24.25}
+{"task_id": "sharded-GSM8K/1068", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 24.28}
+{"task_id": "sharded-GSM8K/107", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 28.96}
+{"task_id": "sharded-GSM8K/107", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 28.96}
+{"task_id": "sharded-GSM8K/1113", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 17.11}
+{"task_id": "sharded-GSM8K/1113", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 17.11}
+{"task_id": "sharded-GSM8K/1124", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 34.31}
+{"task_id": "sharded-GSM8K/1124", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 34.31}
+{"task_id": "sharded-GSM8K/1131", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 27.82}
+{"task_id": "sharded-GSM8K/1131", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 27.82}
+{"task_id": "sharded-GSM8K/1132", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 22.81}
+{"task_id": "sharded-GSM8K/1132", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 22.81}
+{"task_id": "sharded-GSM8K/1166", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 38.73}
+{"task_id": "sharded-GSM8K/1166", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 38.73}
+{"task_id": "sharded-GSM8K/117", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 14.8}
+{"task_id": "sharded-GSM8K/117", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 14.8}
+{"task_id": "sharded-GSM8K/1180", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 28.93}
+{"task_id": "sharded-GSM8K/1180", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 28.93}
+{"task_id": "sharded-GSM8K/1187", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 18.26}
+{"task_id": "sharded-GSM8K/1187", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 18.26}
+{"task_id": "sharded-GSM8K/1190", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 33.55}
+{"task_id": "sharded-GSM8K/1190", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 33.55}
+{"task_id": "sharded-GSM8K/1197", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 25.11}
+{"task_id": "sharded-GSM8K/1197", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 25.11}
+{"task_id": "sharded-GSM8K/1207", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 18.24}
+{"task_id": "sharded-GSM8K/1207", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 18.24}
+{"task_id": "sharded-GSM8K/122", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 27.82}
+{"task_id": "sharded-GSM8K/122", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 27.82}
+{"task_id": "sharded-GSM8K/1240", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 23.45}
+{"task_id": "sharded-GSM8K/1240", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 23.45}
+{"task_id": "sharded-GSM8K/1246", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 13.11}
+{"task_id": "sharded-GSM8K/1246", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 13.11}
+{"task_id": "sharded-GSM8K/1247", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 20.67}
+{"task_id": "sharded-GSM8K/1247", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 20.67}
+{"task_id": "sharded-GSM8K/1260", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 17.05}
+{"task_id": "sharded-GSM8K/1260", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 17.05}
+{"task_id": "sharded-GSM8K/1269", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 43.84}
+{"task_id": "sharded-GSM8K/1269", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 43.84}
+{"task_id": "sharded-GSM8K/1287", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 29.03}
+{"task_id": "sharded-GSM8K/1287", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 29.03}
+{"task_id": "sharded-GSM8K/1303", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 36.06}
+{"task_id": "sharded-GSM8K/1303", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 36.06}
+{"task_id": "sharded-GSM8K/14", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 20.35}
+{"task_id": "sharded-GSM8K/14", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 20.35}
+{"task_id": "sharded-GSM8K/140", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 15.21}
+{"task_id": "sharded-GSM8K/140", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 15.22}
+{"task_id": "sharded-GSM8K/143", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 20.69}
+{"task_id": "sharded-GSM8K/143", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 20.69}
+{"task_id": "sharded-GSM8K/144", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 39.83}
+{"task_id": "sharded-GSM8K/144", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 39.83}
+{"task_id": "sharded-GSM8K/158", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 19.69}
+{"task_id": "sharded-GSM8K/158", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 19.69}
+{"task_id": "sharded-GSM8K/178", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 19.41}
+{"task_id": "sharded-GSM8K/178", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 19.41}
+{"task_id": "sharded-GSM8K/189", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 21.05}
+{"task_id": "sharded-GSM8K/189", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 21.05}
+{"task_id": "sharded-GSM8K/2", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 28.13}
+{"task_id": "sharded-GSM8K/2", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 28.13}
+{"task_id": "sharded-GSM8K/201", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 32.77}
+{"task_id": "sharded-GSM8K/201", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 32.77}
+{"task_id": "sharded-GSM8K/214", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 32.49}
+{"task_id": "sharded-GSM8K/214", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 32.49}
+{"task_id": "sharded-GSM8K/215", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 10.77}
+{"task_id": "sharded-GSM8K/215", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 10.77}
+{"task_id": "sharded-GSM8K/234", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 27.26}
+{"task_id": "sharded-GSM8K/234", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 27.26}
+{"task_id": "sharded-GSM8K/237", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 10.88}
+{"task_id": "sharded-GSM8K/237", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 10.88}
+{"task_id": "sharded-GSM8K/248", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 13.15}
+{"task_id": "sharded-GSM8K/248", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 13.15}
+{"task_id": "sharded-GSM8K/267", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 36.14}
+{"task_id": "sharded-GSM8K/267", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 36.14}
+{"task_id": "sharded-GSM8K/283", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 27.48}
+{"task_id": "sharded-GSM8K/283", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 27.48}
+{"task_id": "sharded-GSM8K/288", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": false, "failure_type": "unadopted_state", "seconds": 19.98}
+{"task_id": "sharded-GSM8K/288", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": false, "failure_type": "unadopted_state", "seconds": 19.98}
+{"task_id": "sharded-GSM8K/307", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 32.97}
+{"task_id": "sharded-GSM8K/307", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 32.97}
+{"task_id": "sharded-GSM8K/315", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 22.24}
+{"task_id": "sharded-GSM8K/315", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 22.24}
+{"task_id": "sharded-GSM8K/346", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 23.44}
+{"task_id": "sharded-GSM8K/346", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 23.45}
+{"task_id": "sharded-GSM8K/359", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 49.27}
+{"task_id": "sharded-GSM8K/359", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 49.27}
+{"task_id": "sharded-GSM8K/369", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 27.44}
+{"task_id": "sharded-GSM8K/369", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 27.44}
+{"task_id": "sharded-GSM8K/378", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 37.75}
+{"task_id": "sharded-GSM8K/378", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 37.75}
+{"task_id": "sharded-GSM8K/40", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 12.51}
+{"task_id": "sharded-GSM8K/40", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 12.52}
+{"task_id": "sharded-GSM8K/401", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 17.56}
+{"task_id": "sharded-GSM8K/401", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 17.56}
+{"task_id": "sharded-GSM8K/416", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 28.32}
+{"task_id": "sharded-GSM8K/416", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 28.32}
+{"task_id": "sharded-GSM8K/417", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 28.03}
+{"task_id": "sharded-GSM8K/417", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 28.03}
+{"task_id": "sharded-GSM8K/420", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 14.07}
+{"task_id": "sharded-GSM8K/420", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 14.07}
+{"task_id": "sharded-GSM8K/427", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 29.75}
+{"task_id": "sharded-GSM8K/427", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 29.75}
+{"task_id": "sharded-GSM8K/435", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 14.56}
+{"task_id": "sharded-GSM8K/435", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 14.57}
+{"task_id": "sharded-GSM8K/44", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 21.71}
+{"task_id": "sharded-GSM8K/44", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 21.71}
+{"task_id": "sharded-GSM8K/465", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 17.09}
+{"task_id": "sharded-GSM8K/465", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 17.09}
+{"task_id": "sharded-GSM8K/477", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 19.6}
+{"task_id": "sharded-GSM8K/477", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 19.6}
+{"task_id": "sharded-GSM8K/510", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 30.0}
+{"task_id": "sharded-GSM8K/510", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 30.0}
+{"task_id": "sharded-GSM8K/534", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 27.99}
+{"task_id": "sharded-GSM8K/534", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 27.99}
+{"task_id": "sharded-GSM8K/535", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 16.5}
+{"task_id": "sharded-GSM8K/535", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 16.5}
+{"task_id": "sharded-GSM8K/543", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 14.3}
+{"task_id": "sharded-GSM8K/543", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 14.3}
+{"task_id": "sharded-GSM8K/547", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 21.86}
+{"task_id": "sharded-GSM8K/547", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 21.86}
+{"task_id": "sharded-GSM8K/562", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 33.31}
+{"task_id": "sharded-GSM8K/562", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 33.31}
+{"task_id": "sharded-GSM8K/576", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 24.69}
+{"task_id": "sharded-GSM8K/576", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 24.69}
+{"task_id": "sharded-GSM8K/584", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 22.79}
+{"task_id": "sharded-GSM8K/584", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 22.79}
+{"task_id": "sharded-GSM8K/598", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 23.09}
+{"task_id": "sharded-GSM8K/598", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 23.09}
+{"task_id": "sharded-GSM8K/621", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 31.6}
+{"task_id": "sharded-GSM8K/621", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 31.6}
+{"task_id": "sharded-GSM8K/642", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 26.42}
+{"task_id": "sharded-GSM8K/642", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 26.42}
+{"task_id": "sharded-GSM8K/646", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 18.16}
+{"task_id": "sharded-GSM8K/646", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 18.16}
+{"task_id": "sharded-GSM8K/651", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 25.92}
+{"task_id": "sharded-GSM8K/651", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 25.92}
+{"task_id": "sharded-GSM8K/698", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 15.06}
+{"task_id": "sharded-GSM8K/698", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 15.06}
+{"task_id": "sharded-GSM8K/728", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 18.44}
+{"task_id": "sharded-GSM8K/728", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 18.44}
+{"task_id": "sharded-GSM8K/739", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 11.9}
+{"task_id": "sharded-GSM8K/739", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 11.9}
+{"task_id": "sharded-GSM8K/740", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 12.79}
+{"task_id": "sharded-GSM8K/740", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 12.79}
+{"task_id": "sharded-GSM8K/751", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 15.87}
+{"task_id": "sharded-GSM8K/751", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 15.87}
+{"task_id": "sharded-GSM8K/752", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 9.99}
+{"task_id": "sharded-GSM8K/752", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 9.99}
+{"task_id": "sharded-GSM8K/784", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 18.27}
+{"task_id": "sharded-GSM8K/784", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 18.27}
+{"task_id": "sharded-GSM8K/799", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 12.65}
+{"task_id": "sharded-GSM8K/799", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 12.65}
+{"task_id": "sharded-GSM8K/808", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 23.04}
+{"task_id": "sharded-GSM8K/808", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 23.04}
+{"task_id": "sharded-GSM8K/825", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 25.58}
+{"task_id": "sharded-GSM8K/825", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 25.58}
+{"task_id": "sharded-GSM8K/829", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 31.0}
+{"task_id": "sharded-GSM8K/829", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 31.0}
+{"task_id": "sharded-GSM8K/855", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 29.76}
+{"task_id": "sharded-GSM8K/855", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 29.76}
+{"task_id": "sharded-GSM8K/856", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 20.82}
+{"task_id": "sharded-GSM8K/856", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 20.82}
+{"task_id": "sharded-GSM8K/871", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 23.12}
+{"task_id": "sharded-GSM8K/871", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 23.12}
+{"task_id": "sharded-GSM8K/875", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 11.26}
+{"task_id": "sharded-GSM8K/875", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 11.26}
+{"task_id": "sharded-GSM8K/901", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": false, "failure_type": "unadopted_state", "seconds": 26.01}
+{"task_id": "sharded-GSM8K/901", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": false, "failure_type": "unadopted_state", "seconds": 26.01}
+{"task_id": "sharded-GSM8K/913", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 15.74}
+{"task_id": "sharded-GSM8K/913", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 15.74}
+{"task_id": "sharded-GSM8K/916", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 29.14}
+{"task_id": "sharded-GSM8K/916", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 29.14}
+{"task_id": "sharded-GSM8K/927", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 21.4}
+{"task_id": "sharded-GSM8K/927", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 21.4}
+{"task_id": "sharded-GSM8K/929", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 21.15}
+{"task_id": "sharded-GSM8K/929", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 21.15}
+{"task_id": "sharded-GSM8K/932", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 22.85}
+{"task_id": "sharded-GSM8K/932", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 22.85}
+{"task_id": "sharded-GSM8K/941", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 16.99}
+{"task_id": "sharded-GSM8K/941", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 16.99}
+{"task_id": "sharded-GSM8K/942", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 24.16}
+{"task_id": "sharded-GSM8K/942", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 24.16}
+{"task_id": "sharded-GSM8K/953", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 26.25}
+{"task_id": "sharded-GSM8K/953", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 26.25}
+{"task_id": "sharded-GSM8K/961", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 12.27}
+{"task_id": "sharded-GSM8K/961", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 12.27}
+{"task_id": "sharded-GSM8K/965", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 21.82}
+{"task_id": "sharded-GSM8K/965", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 21.82}
+{"task_id": "sharded-GSM8K/968", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 31.76}
+{"task_id": "sharded-GSM8K/968", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 31.76}
+{"task_id": "sharded-GSM8K/976", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 30.4}
+{"task_id": "sharded-GSM8K/976", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": true, "failure_type": null, "seconds": 30.4}
+{"task_id": "sharded-GSM8K/991", "condition": "discussed", "span_mode": "event", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 84.55}
+{"task_id": "sharded-GSM8K/991", "condition": "discussed", "span_mode": "history", "weight": 1.0, "correct": false, "failure_type": "other", "seconds": 84.55}
+{"task_id": "sharded-GSM8K/1011", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 45.54}
+{"task_id": "sharded-GSM8K/1011", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 46.06}
+{"task_id": "sharded-GSM8K/1019", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 20.65}
+{"task_id": "sharded-GSM8K/1019", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 21.93}
+{"task_id": "sharded-GSM8K/1027", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 29.57}
+{"task_id": "sharded-GSM8K/1027", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 22.5}
+{"task_id": "sharded-GSM8K/1047", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 57.53}
+{"task_id": "sharded-GSM8K/1047", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 51.91}
+{"task_id": "sharded-GSM8K/1058", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 19.91}
+{"task_id": "sharded-GSM8K/1058", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 22.02}
+{"task_id": "sharded-GSM8K/1059", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 22.19}
+{"task_id": "sharded-GSM8K/1059", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 19.68}
+{"task_id": "sharded-GSM8K/1066", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 27.4}
+{"task_id": "sharded-GSM8K/1066", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 32.25}
+{"task_id": "sharded-GSM8K/1068", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 38.26}
+{"task_id": "sharded-GSM8K/1068", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 27.09}
+{"task_id": "sharded-GSM8K/107", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 49.24}
+{"task_id": "sharded-GSM8K/107", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 44.97}
+{"task_id": "sharded-GSM8K/1113", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 26.0}
+{"task_id": "sharded-GSM8K/1113", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 13.11}
+{"task_id": "sharded-GSM8K/1124", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 55.54}
+{"task_id": "sharded-GSM8K/1124", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 45.8}
+{"task_id": "sharded-GSM8K/1131", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 40.52}
+{"task_id": "sharded-GSM8K/1131", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 27.99}
+{"task_id": "sharded-GSM8K/1132", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 28.73}
+{"task_id": "sharded-GSM8K/1132", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 27.34}
+{"task_id": "sharded-GSM8K/1166", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 69.44}
+{"task_id": "sharded-GSM8K/1166", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 53.71}
+{"task_id": "sharded-GSM8K/117", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 21.83}
+{"task_id": "sharded-GSM8K/117", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 17.76}
+{"task_id": "sharded-GSM8K/1180", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 50.59}
+{"task_id": "sharded-GSM8K/1180", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 39.29}
+{"task_id": "sharded-GSM8K/1187", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 24.0}
+{"task_id": "sharded-GSM8K/1187", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 26.3}
+{"task_id": "sharded-GSM8K/1190", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 54.13}
+{"task_id": "sharded-GSM8K/1190", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 47.65}
+{"task_id": "sharded-GSM8K/1197", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 26.03}
+{"task_id": "sharded-GSM8K/1197", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 27.25}
+{"task_id": "sharded-GSM8K/1207", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 21.63}
+{"task_id": "sharded-GSM8K/1207", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 22.16}
+{"task_id": "sharded-GSM8K/122", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 35.69}
+{"task_id": "sharded-GSM8K/122", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 28.35}
+{"task_id": "sharded-GSM8K/1240", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 37.79}
+{"task_id": "sharded-GSM8K/1240", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 26.78}
+{"task_id": "sharded-GSM8K/1246", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 17.39}
+{"task_id": "sharded-GSM8K/1246", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 14.47}
+{"task_id": "sharded-GSM8K/1247", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 28.61}
+{"task_id": "sharded-GSM8K/1247", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 25.6}
+{"task_id": "sharded-GSM8K/1260", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 22.75}
+{"task_id": "sharded-GSM8K/1260", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 22.55}
+{"task_id": "sharded-GSM8K/1269", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 64.53}
+{"task_id": "sharded-GSM8K/1269", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 73.56}
+{"task_id": "sharded-GSM8K/1287", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 46.73}
+{"task_id": "sharded-GSM8K/1287", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 44.22}
+{"task_id": "sharded-GSM8K/1303", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 50.77}
+{"task_id": "sharded-GSM8K/1303", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 46.63}
+{"task_id": "sharded-GSM8K/14", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 27.29}
+{"task_id": "sharded-GSM8K/14", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 22.63}
+{"task_id": "sharded-GSM8K/140", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 19.95}
+{"task_id": "sharded-GSM8K/140", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 19.64}
+{"task_id": "sharded-GSM8K/143", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 27.48}
+{"task_id": "sharded-GSM8K/143", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 24.33}
+{"task_id": "sharded-GSM8K/144", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 82.2}
+{"task_id": "sharded-GSM8K/144", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 41.28}
+{"task_id": "sharded-GSM8K/158", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 26.78}
+{"task_id": "sharded-GSM8K/158", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 21.96}
+{"task_id": "sharded-GSM8K/178", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 24.72}
+{"task_id": "sharded-GSM8K/178", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 19.6}
+{"task_id": "sharded-GSM8K/189", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 25.19}
+{"task_id": "sharded-GSM8K/189", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 24.96}
+{"task_id": "sharded-GSM8K/2", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 39.2}
+{"task_id": "sharded-GSM8K/2", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 31.89}
+{"task_id": "sharded-GSM8K/201", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 52.31}
+{"task_id": "sharded-GSM8K/201", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 31.54}
+{"task_id": "sharded-GSM8K/214", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 46.24}
+{"task_id": "sharded-GSM8K/214", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 40.27}
+{"task_id": "sharded-GSM8K/215", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 16.16}
+{"task_id": "sharded-GSM8K/215", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 16.35}
+{"task_id": "sharded-GSM8K/234", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 54.33}
+{"task_id": "sharded-GSM8K/234", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 26.05}
+{"task_id": "sharded-GSM8K/237", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 14.64}
+{"task_id": "sharded-GSM8K/237", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 16.59}
+{"task_id": "sharded-GSM8K/248", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 17.25}
+{"task_id": "sharded-GSM8K/248", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 16.85}
+{"task_id": "sharded-GSM8K/267", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 48.71}
+{"task_id": "sharded-GSM8K/267", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 43.62}
+{"task_id": "sharded-GSM8K/283", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 45.92}
+{"task_id": "sharded-GSM8K/283", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 35.01}
+{"task_id": "sharded-GSM8K/288", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": false, "failure_type": "unadopted_state", "seconds": 25.78}
+{"task_id": "sharded-GSM8K/288", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 23.92}
+{"task_id": "sharded-GSM8K/307", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 47.83}
+{"task_id": "sharded-GSM8K/307", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 34.09}
+{"task_id": "sharded-GSM8K/315", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 27.63}
+{"task_id": "sharded-GSM8K/315", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 25.92}
+{"task_id": "sharded-GSM8K/346", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 31.53}
+{"task_id": "sharded-GSM8K/346", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 24.11}
+{"task_id": "sharded-GSM8K/359", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 86.15}
+{"task_id": "sharded-GSM8K/359", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 57.03}
+{"task_id": "sharded-GSM8K/369", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 45.53}
+{"task_id": "sharded-GSM8K/369", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 36.02}
+{"task_id": "sharded-GSM8K/378", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 43.58}
+{"task_id": "sharded-GSM8K/378", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 27.57}
+{"task_id": "sharded-GSM8K/40", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 14.15}
+{"task_id": "sharded-GSM8K/40", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 10.36}
+{"task_id": "sharded-GSM8K/401", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 20.42}
+{"task_id": "sharded-GSM8K/401", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 20.14}
+{"task_id": "sharded-GSM8K/416", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 44.95}
+{"task_id": "sharded-GSM8K/416", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 32.67}
+{"task_id": "sharded-GSM8K/417", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 37.52}
+{"task_id": "sharded-GSM8K/417", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 35.28}
+{"task_id": "sharded-GSM8K/420", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 24.53}
+{"task_id": "sharded-GSM8K/420", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 22.83}
+{"task_id": "sharded-GSM8K/427", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 41.47}
+{"task_id": "sharded-GSM8K/427", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 38.34}
+{"task_id": "sharded-GSM8K/435", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 21.29}
+{"task_id": "sharded-GSM8K/435", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 27.77}
+{"task_id": "sharded-GSM8K/44", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 31.99}
+{"task_id": "sharded-GSM8K/44", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 30.41}
+{"task_id": "sharded-GSM8K/465", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 26.44}
+{"task_id": "sharded-GSM8K/465", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 31.63}
+{"task_id": "sharded-GSM8K/477", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 25.23}
+{"task_id": "sharded-GSM8K/477", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 20.54}
+{"task_id": "sharded-GSM8K/510", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 43.36}
+{"task_id": "sharded-GSM8K/510", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 45.65}
+{"task_id": "sharded-GSM8K/534", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 49.62}
+{"task_id": "sharded-GSM8K/534", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 53.37}
+{"task_id": "sharded-GSM8K/535", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 21.17}
+{"task_id": "sharded-GSM8K/535", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 17.91}
+{"task_id": "sharded-GSM8K/543", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 18.93}
+{"task_id": "sharded-GSM8K/543", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 17.73}
+{"task_id": "sharded-GSM8K/547", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 27.98}
+{"task_id": "sharded-GSM8K/547", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 23.13}
+{"task_id": "sharded-GSM8K/562", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 64.12}
+{"task_id": "sharded-GSM8K/562", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 57.55}
+{"task_id": "sharded-GSM8K/576", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 42.94}
+{"task_id": "sharded-GSM8K/576", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 45.87}
+{"task_id": "sharded-GSM8K/584", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 33.42}
+{"task_id": "sharded-GSM8K/584", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 27.25}
+{"task_id": "sharded-GSM8K/598", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 31.9}
+{"task_id": "sharded-GSM8K/598", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 28.25}
+{"task_id": "sharded-GSM8K/621", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 53.95}
+{"task_id": "sharded-GSM8K/621", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 27.26}
+{"task_id": "sharded-GSM8K/642", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 33.64}
+{"task_id": "sharded-GSM8K/642", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 34.99}
+{"task_id": "sharded-GSM8K/646", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 24.0}
+{"task_id": "sharded-GSM8K/646", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 26.32}
+{"task_id": "sharded-GSM8K/651", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 31.68}
+{"task_id": "sharded-GSM8K/651", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 34.02}
+{"task_id": "sharded-GSM8K/698", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 18.89}
+{"task_id": "sharded-GSM8K/698", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 20.17}
+{"task_id": "sharded-GSM8K/728", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 23.89}
+{"task_id": "sharded-GSM8K/728", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 24.92}
+{"task_id": "sharded-GSM8K/739", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 15.4}
+{"task_id": "sharded-GSM8K/739", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 19.44}
+{"task_id": "sharded-GSM8K/740", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 25.26}
+{"task_id": "sharded-GSM8K/740", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 28.97}
+{"task_id": "sharded-GSM8K/751", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 21.29}
+{"task_id": "sharded-GSM8K/751", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 22.88}
+{"task_id": "sharded-GSM8K/752", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 12.51}
+{"task_id": "sharded-GSM8K/752", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 13.06}
+{"task_id": "sharded-GSM8K/784", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 27.43}
+{"task_id": "sharded-GSM8K/784", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 25.67}
+{"task_id": "sharded-GSM8K/799", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 15.87}
+{"task_id": "sharded-GSM8K/799", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 17.13}
+{"task_id": "sharded-GSM8K/808", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 30.44}
+{"task_id": "sharded-GSM8K/808", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 25.79}
+{"task_id": "sharded-GSM8K/825", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 45.18}
+{"task_id": "sharded-GSM8K/825", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 52.88}
+{"task_id": "sharded-GSM8K/829", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 37.06}
+{"task_id": "sharded-GSM8K/829", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 26.53}
+{"task_id": "sharded-GSM8K/855", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 47.39}
+{"task_id": "sharded-GSM8K/855", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 123.25}
+{"task_id": "sharded-GSM8K/856", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 29.27}
+{"task_id": "sharded-GSM8K/856", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 23.98}
+{"task_id": "sharded-GSM8K/871", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 29.87}
+{"task_id": "sharded-GSM8K/871", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 25.66}
+{"task_id": "sharded-GSM8K/875", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 13.0}
+{"task_id": "sharded-GSM8K/875", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 13.04}
+{"task_id": "sharded-GSM8K/901", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": false, "failure_type": "unadopted_state", "seconds": 36.68}
+{"task_id": "sharded-GSM8K/901", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": false, "failure_type": "unadopted_state", "seconds": 43.52}
+{"task_id": "sharded-GSM8K/913", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 22.13}
+{"task_id": "sharded-GSM8K/913", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 22.9}
+{"task_id": "sharded-GSM8K/916", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 43.94}
+{"task_id": "sharded-GSM8K/916", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 32.74}
+{"task_id": "sharded-GSM8K/927", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 29.38}
+{"task_id": "sharded-GSM8K/927", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 26.43}
+{"task_id": "sharded-GSM8K/929", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 20.82}
+{"task_id": "sharded-GSM8K/929", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 14.86}
+{"task_id": "sharded-GSM8K/932", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 21.74}
+{"task_id": "sharded-GSM8K/932", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 18.69}
+{"task_id": "sharded-GSM8K/941", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 15.3}
+{"task_id": "sharded-GSM8K/941", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 12.42}
+{"task_id": "sharded-GSM8K/942", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 24.33}
+{"task_id": "sharded-GSM8K/942", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 16.48}
+{"task_id": "sharded-GSM8K/953", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 23.59}
+{"task_id": "sharded-GSM8K/953", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 32.02}
+{"task_id": "sharded-GSM8K/961", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 10.57}
+{"task_id": "sharded-GSM8K/961", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 13.41}
+{"task_id": "sharded-GSM8K/965", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 21.29}
+{"task_id": "sharded-GSM8K/965", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 28.37}
+{"task_id": "sharded-GSM8K/968", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": false, "failure_type": "other", "seconds": 52.18}
+{"task_id": "sharded-GSM8K/968", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 28.13}
+{"task_id": "sharded-GSM8K/976", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 33.6}
+{"task_id": "sharded-GSM8K/976", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 35.78}
+{"task_id": "sharded-GSM8K/991", "condition": "discussed", "span_mode": "event", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 28.09}
+{"task_id": "sharded-GSM8K/991", "condition": "discussed", "span_mode": "history", "weight": 0.1, "correct": true, "failure_type": null, "seconds": 21.38}
+{"task_id": "sharded-GSM8K/1011", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 31.65}
+{"task_id": "sharded-GSM8K/1011", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 31.3}
+{"task_id": "sharded-GSM8K/1019", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 14.94}
+{"task_id": "sharded-GSM8K/1019", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 16.33}
+{"task_id": "sharded-GSM8K/1027", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 13.44}
+{"task_id": "sharded-GSM8K/1027", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 21.29}
+{"task_id": "sharded-GSM8K/1047", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 39.79}
+{"task_id": "sharded-GSM8K/1047", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 42.33}
+{"task_id": "sharded-GSM8K/1058", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 13.96}
+{"task_id": "sharded-GSM8K/1058", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 16.04}
+{"task_id": "sharded-GSM8K/1059", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 15.32}
+{"task_id": "sharded-GSM8K/1059", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 13.86}
+{"task_id": "sharded-GSM8K/1066", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 19.48}
+{"task_id": "sharded-GSM8K/1066", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 19.77}
+{"task_id": "sharded-GSM8K/1068", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 26.23}
+{"task_id": "sharded-GSM8K/1068", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 22.46}
+{"task_id": "sharded-GSM8K/107", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 32.02}
+{"task_id": "sharded-GSM8K/107", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 26.86}
+{"task_id": "sharded-GSM8K/1113", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 13.63}
+{"task_id": "sharded-GSM8K/1113", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 8.6}
+{"task_id": "sharded-GSM8K/1124", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 37.07}
+{"task_id": "sharded-GSM8K/1124", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 25.97}
+{"task_id": "sharded-GSM8K/1131", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 27.56}
+{"task_id": "sharded-GSM8K/1131", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 18.65}
+{"task_id": "sharded-GSM8K/1132", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 18.93}
+{"task_id": "sharded-GSM8K/1132", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 25.49}
+{"task_id": "sharded-GSM8K/1166", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 46.64}
+{"task_id": "sharded-GSM8K/1166", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 38.74}
+{"task_id": "sharded-GSM8K/117", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 14.15}
+{"task_id": "sharded-GSM8K/117", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 9.22}
+{"task_id": "sharded-GSM8K/1180", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 32.12}
+{"task_id": "sharded-GSM8K/1180", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 17.36}
+{"task_id": "sharded-GSM8K/1187", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 14.74}
+{"task_id": "sharded-GSM8K/1187", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 17.3}
+{"task_id": "sharded-GSM8K/1190", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 35.9}
+{"task_id": "sharded-GSM8K/1190", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 37.05}
+{"task_id": "sharded-GSM8K/1197", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 17.2}
+{"task_id": "sharded-GSM8K/1197", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 17.92}
+{"task_id": "sharded-GSM8K/1207", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 14.93}
+{"task_id": "sharded-GSM8K/1207", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 10.91}
+{"task_id": "sharded-GSM8K/122", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 24.09}
+{"task_id": "sharded-GSM8K/122", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 21.5}
+{"task_id": "sharded-GSM8K/1240", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 39.74}
+{"task_id": "sharded-GSM8K/1240", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 17.11}
+{"task_id": "sharded-GSM8K/1246", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 12.07}
+{"task_id": "sharded-GSM8K/1246", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 13.04}
+{"task_id": "sharded-GSM8K/1247", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 19.32}
+{"task_id": "sharded-GSM8K/1247", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": false, "failure_type": "unadopted_state", "seconds": 14.74}
+{"task_id": "sharded-GSM8K/1260", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 16.04}
+{"task_id": "sharded-GSM8K/1260", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 11.59}
+{"task_id": "sharded-GSM8K/1269", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 91.49}
+{"task_id": "sharded-GSM8K/1269", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 31.3}
+{"task_id": "sharded-GSM8K/1287", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 25.24}
+{"task_id": "sharded-GSM8K/1287", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 44.12}
+{"task_id": "sharded-GSM8K/1303", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 21.86}
+{"task_id": "sharded-GSM8K/1303", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 38.79}
+{"task_id": "sharded-GSM8K/14", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 18.74}
+{"task_id": "sharded-GSM8K/14", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 20.21}
+{"task_id": "sharded-GSM8K/140", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 13.24}
+{"task_id": "sharded-GSM8K/140", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 14.89}
+{"task_id": "sharded-GSM8K/143", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 18.7}
+{"task_id": "sharded-GSM8K/143", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 20.04}
+{"task_id": "sharded-GSM8K/144", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 51.22}
+{"task_id": "sharded-GSM8K/144", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 32.02}
+{"task_id": "sharded-GSM8K/158", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 18.36}
+{"task_id": "sharded-GSM8K/158", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 15.08}
+{"task_id": "sharded-GSM8K/178", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 17.28}
+{"task_id": "sharded-GSM8K/178", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 14.25}
+{"task_id": "sharded-GSM8K/189", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 16.47}
+{"task_id": "sharded-GSM8K/189", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 20.17}
+{"task_id": "sharded-GSM8K/2", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 27.05}
+{"task_id": "sharded-GSM8K/2", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 31.55}
+{"task_id": "sharded-GSM8K/201", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 35.41}
+{"task_id": "sharded-GSM8K/201", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 22.72}
+{"task_id": "sharded-GSM8K/214", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 32.44}
+{"task_id": "sharded-GSM8K/214", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 42.82}
+{"task_id": "sharded-GSM8K/215", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 11.52}
+{"task_id": "sharded-GSM8K/215", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 11.08}
+{"task_id": "sharded-GSM8K/234", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 34.82}
+{"task_id": "sharded-GSM8K/234", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 21.89}
+{"task_id": "sharded-GSM8K/237", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 10.13}
+{"task_id": "sharded-GSM8K/237", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 9.65}
+{"task_id": "sharded-GSM8K/248", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 11.87}
+{"task_id": "sharded-GSM8K/248", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 9.75}
+{"task_id": "sharded-GSM8K/267", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 34.49}
+{"task_id": "sharded-GSM8K/267", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 66.81}
+{"task_id": "sharded-GSM8K/283", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 25.84}
+{"task_id": "sharded-GSM8K/283", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 33.79}
+{"task_id": "sharded-GSM8K/288", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": false, "failure_type": "unadopted_state", "seconds": 17.66}
+{"task_id": "sharded-GSM8K/288", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 14.67}
+{"task_id": "sharded-GSM8K/307", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 32.22}
+{"task_id": "sharded-GSM8K/307", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 20.22}
+{"task_id": "sharded-GSM8K/315", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 17.72}
+{"task_id": "sharded-GSM8K/315", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 15.41}
+{"task_id": "sharded-GSM8K/346", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 21.9}
+{"task_id": "sharded-GSM8K/346", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 19.05}
+{"task_id": "sharded-GSM8K/359", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 58.03}
+{"task_id": "sharded-GSM8K/359", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 39.8}
+{"task_id": "sharded-GSM8K/369", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 30.97}
+{"task_id": "sharded-GSM8K/369", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 22.17}
+{"task_id": "sharded-GSM8K/378", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 32.35}
+{"task_id": "sharded-GSM8K/378", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 11.93}
+{"task_id": "sharded-GSM8K/40", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 9.41}
+{"task_id": "sharded-GSM8K/40", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 9.22}
+{"task_id": "sharded-GSM8K/401", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 13.95}
+{"task_id": "sharded-GSM8K/401", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 10.94}
+{"task_id": "sharded-GSM8K/416", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 29.8}
+{"task_id": "sharded-GSM8K/416", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 25.44}
+{"task_id": "sharded-GSM8K/417", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 33.32}
+{"task_id": "sharded-GSM8K/417", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 22.82}
+{"task_id": "sharded-GSM8K/420", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 16.52}
+{"task_id": "sharded-GSM8K/420", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 13.77}
+{"task_id": "sharded-GSM8K/427", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 32.25}
+{"task_id": "sharded-GSM8K/427", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 23.43}
+{"task_id": "sharded-GSM8K/435", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 14.0}
+{"task_id": "sharded-GSM8K/435", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 13.11}
+{"task_id": "sharded-GSM8K/44", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 21.53}
+{"task_id": "sharded-GSM8K/44", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 18.48}
+{"task_id": "sharded-GSM8K/465", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 17.9}
+{"task_id": "sharded-GSM8K/465", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 16.33}
+{"task_id": "sharded-GSM8K/477", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 15.56}
+{"task_id": "sharded-GSM8K/477", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 15.77}
+{"task_id": "sharded-GSM8K/510", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 27.59}
+{"task_id": "sharded-GSM8K/510", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 24.21}
+{"task_id": "sharded-GSM8K/534", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 33.95}
+{"task_id": "sharded-GSM8K/534", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 31.88}
+{"task_id": "sharded-GSM8K/535", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 13.64}
+{"task_id": "sharded-GSM8K/535", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 15.44}
+{"task_id": "sharded-GSM8K/543", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 12.68}
+{"task_id": "sharded-GSM8K/543", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 11.41}
+{"task_id": "sharded-GSM8K/547", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 19.01}
+{"task_id": "sharded-GSM8K/547", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 15.44}
+{"task_id": "sharded-GSM8K/562", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 43.5}
+{"task_id": "sharded-GSM8K/562", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 27.33}
+{"task_id": "sharded-GSM8K/576", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 29.49}
+{"task_id": "sharded-GSM8K/576", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 28.07}
+{"task_id": "sharded-GSM8K/584", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 22.58}
+{"task_id": "sharded-GSM8K/584", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 20.57}
+{"task_id": "sharded-GSM8K/598", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 20.82}
+{"task_id": "sharded-GSM8K/598", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 24.62}
+{"task_id": "sharded-GSM8K/621", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 35.86}
+{"task_id": "sharded-GSM8K/621", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 17.77}
+{"task_id": "sharded-GSM8K/642", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 23.07}
+{"task_id": "sharded-GSM8K/642", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 23.19}
+{"task_id": "sharded-GSM8K/646", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 16.78}
+{"task_id": "sharded-GSM8K/646", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 18.23}
+{"task_id": "sharded-GSM8K/651", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 20.34}
+{"task_id": "sharded-GSM8K/651", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 20.2}
+{"task_id": "sharded-GSM8K/698", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 12.7}
+{"task_id": "sharded-GSM8K/698", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 15.2}
+{"task_id": "sharded-GSM8K/728", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 17.36}
+{"task_id": "sharded-GSM8K/728", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 17.96}
+{"task_id": "sharded-GSM8K/739", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 10.28}
+{"task_id": "sharded-GSM8K/739", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 12.64}
+{"task_id": "sharded-GSM8K/740", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 16.64}
+{"task_id": "sharded-GSM8K/740", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 25.03}
+{"task_id": "sharded-GSM8K/751", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 15.02}
+{"task_id": "sharded-GSM8K/751", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 14.86}
+{"task_id": "sharded-GSM8K/752", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 8.89}
+{"task_id": "sharded-GSM8K/752", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 10.31}
+{"task_id": "sharded-GSM8K/784", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 18.0}
+{"task_id": "sharded-GSM8K/784", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 15.95}
+{"task_id": "sharded-GSM8K/799", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 11.04}
+{"task_id": "sharded-GSM8K/799", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 13.45}
+{"task_id": "sharded-GSM8K/808", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 20.49}
+{"task_id": "sharded-GSM8K/808", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 19.64}
+{"task_id": "sharded-GSM8K/825", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 30.88}
+{"task_id": "sharded-GSM8K/825", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 29.26}
+{"task_id": "sharded-GSM8K/829", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 27.2}
+{"task_id": "sharded-GSM8K/829", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 20.58}
+{"task_id": "sharded-GSM8K/855", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 28.66}
+{"task_id": "sharded-GSM8K/855", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 44.58}
+{"task_id": "sharded-GSM8K/856", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 19.0}
+{"task_id": "sharded-GSM8K/856", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 19.73}
+{"task_id": "sharded-GSM8K/871", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 20.78}
+{"task_id": "sharded-GSM8K/871", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 20.62}
+{"task_id": "sharded-GSM8K/875", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 8.91}
+{"task_id": "sharded-GSM8K/875", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 10.53}
+{"task_id": "sharded-GSM8K/901", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 27.04}
+{"task_id": "sharded-GSM8K/901", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": false, "failure_type": "unadopted_state", "seconds": 37.85}
+{"task_id": "sharded-GSM8K/913", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 15.5}
+{"task_id": "sharded-GSM8K/913", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 21.19}
+{"task_id": "sharded-GSM8K/916", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 29.64}
+{"task_id": "sharded-GSM8K/916", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 21.98}
+{"task_id": "sharded-GSM8K/927", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 20.31}
+{"task_id": "sharded-GSM8K/927", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 17.1}
+{"task_id": "sharded-GSM8K/929", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 20.66}
+{"task_id": "sharded-GSM8K/929", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 22.12}
+{"task_id": "sharded-GSM8K/932", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 20.81}
+{"task_id": "sharded-GSM8K/932", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 17.5}
+{"task_id": "sharded-GSM8K/941", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 15.02}
+{"task_id": "sharded-GSM8K/941", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 14.36}
+{"task_id": "sharded-GSM8K/942", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 24.22}
+{"task_id": "sharded-GSM8K/942", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 16.04}
+{"task_id": "sharded-GSM8K/953", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 23.55}
+{"task_id": "sharded-GSM8K/953", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 32.08}
+{"task_id": "sharded-GSM8K/961", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 10.85}
+{"task_id": "sharded-GSM8K/961", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 48.35}
+{"task_id": "sharded-GSM8K/965", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 21.81}
+{"task_id": "sharded-GSM8K/965", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 34.55}
+{"task_id": "sharded-GSM8K/968", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 35.09}
+{"task_id": "sharded-GSM8K/968", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 25.47}
+{"task_id": "sharded-GSM8K/976", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 32.3}
+{"task_id": "sharded-GSM8K/976", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 33.0}
+{"task_id": "sharded-GSM8K/991", "condition": "discussed", "span_mode": "event", "weight": 0.0, "correct": false, "failure_type": "other", "seconds": 35.39}
+{"task_id": "sharded-GSM8K/991", "condition": "discussed", "span_mode": "history", "weight": 0.0, "correct": true, "failure_type": null, "seconds": 43.24}

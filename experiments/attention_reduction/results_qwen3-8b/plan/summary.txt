@@ -1,0 +1,16 @@
+condition  span        w    n     acc   vs w=1  lost gained       p  wrong answers by type
+clean      history  1.00  103   85.4%    +0.0pp     0      0  1.0000  {'other': 15}
+clean      history  0.10  103   88.3%    +2.9pp     4      7  0.5488  {'other': 12}
+clean      history  0.00  103   85.4%    +0.0pp     9      9  1.0000  {'other': 15}
+discussed  event    1.00  103   78.6%    +0.0pp     0      0  1.0000  {'other': 20, 'unadopted_state': 2}
+discussed  event    0.10  103   80.6%    +1.9pp     2      4  0.6875  {'other': 18, 'unadopted_state': 2}
+discussed  event    0.00  103   78.6%    +0.0pp     2      2  1.0000  {'other': 21, 'unadopted_state': 1}
+discussed  history  1.00  103   78.6%    +0.0pp     0      0  1.0000  {'other': 20, 'unadopted_state': 2}
+discussed  history  0.10  103   87.4%    +8.7pp     4     13  0.0490  {'other': 12, 'unadopted_state': 1}
+discussed  history  0.00  103   85.4%    +6.8pp     7     14  0.1892  {'other': 13, 'unadopted_state': 2}
+revision   event    1.00  103   78.6%    +0.0pp     0      0  1.0000  {'other': 22}
+revision   event    0.10  103   78.6%    +0.0pp     2      2  1.0000  {'other': 22}
+revision   event    0.00  103   81.6%    +2.9pp     1      4  0.3750  {'other': 19}
+revision   history  1.00  103   78.6%    +0.0pp     0      0  1.0000  {'other': 22}
+revision   history  0.10  103   85.4%    +6.8pp     4     11  0.1185  {'other': 15}
+revision   history  0.00  103   87.4%    +8.7pp     6     15  0.0784  {'other': 13}

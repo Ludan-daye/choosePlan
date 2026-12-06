@@ -1,0 +1,11 @@
+condition  span        w    n     acc   vs w=1  lost gained       p  wrong answers by type
+discussed  event    1.00  103   47.6%    +0.0pp     0      0  1.0000  {'other': 50, 'unadopted_state': 4}
+discussed  event    0.10  103   46.6%    -1.0pp     6      5  1.0000  {'other': 51, 'unadopted_state': 4}
+discussed  event    0.00  103   46.6%    -1.0pp     6      5  1.0000  {'other': 50, 'unadopted_state': 5}
+discussed  history  1.00  103   47.6%    +0.0pp     0      0  1.0000  {'other': 50, 'unadopted_state': 4}
+discussed  history  0.10  103   38.8%    -8.7pp    21     12  0.1628  {'other': 59, 'unadopted_state': 4}
+revision   event    1.00  103   59.2%    +0.0pp     0      0  1.0000  {'other': 41, 'stale_state': 1}
+revision   event    0.10  103   60.2%    +1.0pp     4      5  1.0000  {'other': 41}
+revision   event    0.00  103   61.2%    +1.9pp     4      6  0.7539  {'other': 40}
+revision   history  1.00  103   59.2%    +0.0pp     0      0  1.0000  {'other': 41, 'stale_state': 1}
+revision   history  0.10  103   39.8%   -19.4pp    26      6  0.0005  {'other': 57, 'stale_state': 5}

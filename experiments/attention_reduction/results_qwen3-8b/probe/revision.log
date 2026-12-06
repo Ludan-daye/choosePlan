@@ -1,0 +1,207 @@
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights:   0%|          | 1/399 [00:00<05:01,  1.32it/s]Loading weights:   1%|          | 2/399 [00:01<05:29,  1.20it/s]Loading weights:   1%|▏         | 5/399 [00:01<01:45,  3.74it/s]Loading weights:   2%|▏         | 7/399 [00:01<01:11,  5.48it/s]Loading weights:   4%|▍         | 15/399 [00:02<00:24, 15.40it/s]Loading weights:   5%|▍         | 19/399 [00:02<00:22, 16.92it/s]Loading weights:   7%|▋         | 27/399 [00:02<00:16, 22.74it/s]Loading weights:   9%|▉         | 35/399 [00:02<00:11, 31.32it/s]Loading weights:  10%|█         | 40/399 [00:02<00:13, 25.73it/s]Loading weights:  11%|█         | 44/399 [00:02<00:12, 27.93it/s]Loading weights:  13%|█▎        | 50/399 [00:03<00:12, 26.95it/s]Loading weights:  14%|█▎        | 54/399 [00:03<00:12, 27.23it/s]Loading weights:  15%|█▌        | 60/399 [00:03<00:12, 27.18it/s]Loading weights:  17%|█▋        | 69/399 [00:03<00:09, 36.35it/s]Loading weights:  19%|█▊        | 74/399 [00:03<00:09, 33.99it/s]Loading weights:  20%|██        | 80/399 [00:03<00:09, 34.95it/s]Loading weights:  21%|██        | 84/399 [00:04<00:10, 30.66it/s]Loading weights:  23%|██▎       | 90/399 [00:04<00:09, 34.00it/s]Loading weights:  24%|██▎       | 94/399 [00:04<00:10, 29.78it/s]Loading weights:  25%|██▌       | 101/399 [00:04<00:08, 36.49it/s]Loading weights:  26%|██▋       | 105/399 [00:04<00:10, 28.96it/s]Loading weights:  27%|██▋       | 109/399 [00:04<00:09, 29.12it/s]Loading weights:  29%|██▊       | 114/399 [00:05<00:08, 33.32it/s]Loading weights:  30%|██▉       | 118/399 [00:05<00:09, 28.42it/s]Loading weights:  31%|███▏      | 125/399 [00:05<00:07, 36.83it/s]Loading weights:  33%|███▎      | 130/399 [00:05<00:08, 32.42it/s]Loading weights:  34%|███▎      | 134/399 [00:05<00:08, 32.74it/s]Loading weights:  35%|███▍      | 138/399 [00:05<00:10, 25.33it/s]Loading weights:  36%|███▋      | 145/399 [00:06<00:07, 32.81it/s]Loading weights:  37%|███▋      | 149/399 [00:06<00:08, 29.10it/s]Loading weights:  39%|███▉      | 155/399 [00:06<00:07, 34.75it/s]Loading weights:  40%|████      | 160/399 [00:06<00:08, 29.07it/s]Loading weights:  42%|████▏     | 167/399 [00:06<00:06, 36.32it/s]Loading weights:  43%|████▎     | 172/399 [00:06<00:07, 31.16it/s]Loading weights:  44%|████▍     | 177/399 [00:07<00:06, 32.04it/s]Loading weights:  46%|████▌     | 182/399 [00:07<00:06, 33.73it/s]Loading weights:  47%|████▋     | 188/399 [00:07<00:05, 38.36it/s]Loading weights:  48%|████▊     | 193/399 [00:07<00:11, 18.56it/s]Loading weights:  49%|████▉     | 197/399 [00:09<00:22,  9.12it/s]Loading weights:  51%|█████     | 202/399 [00:10<00:35,  5.50it/s]Loading weights:  51%|█████     | 204/399 [00:15<01:30,  2.16it/s]Loading weights:  52%|█████▏    | 207/399 [00:15<01:12,  2.65it/s]Loading weights:  52%|█████▏    | 209/399 [00:18<02:03,  1.54it/s]Loading weights:  54%|█████▎    | 214/399 [00:19<01:13,  2.52it/s]Loading weights:  54%|█████▍    | 217/399 [00:19<00:55,  3.27it/s]Loading weights:  56%|█████▌    | 224/399 [00:19<00:30,  5.80it/s]Loading weights:  57%|█████▋    | 228/399 [00:19<00:23,  7.27it/s]Loading weights:  59%|█████▊    | 234/399 [00:19<00:15, 10.64it/s]Loading weights:  60%|█████▉    | 238/399 [00:19<00:12, 12.43it/s]Loading weights:  61%|██████    | 242/399 [00:19<00:10, 15.17it/s]Loading weights:  62%|██████▏   | 247/399 [00:19<00:07, 19.60it/s]Loading weights:  63%|██████▎   | 251/399 [00:20<00:06, 22.30it/s]Loading weights:  64%|██████▍   | 255/399 [00:20<00:05, 24.34it/s]Loading weights:  65%|██████▍   | 259/399 [00:20<00:05, 26.76it/s]Loading weights:  67%|██████▋   | 266/399 [00:20<00:03, 35.03it/s]Loading weights:  68%|██████▊   | 271/399 [00:20<00:03, 33.33it/s]Loading weights:  69%|██████▉   | 275/399 [00:22<00:15,  8.16it/s]Loading weights:  70%|██████▉   | 279/399 [00:22<00:16,  7.16it/s]Loading weights:  71%|███████   | 282/399 [00:25<00:33,  3.47it/s]Loading weights:  71%|███████   | 284/399 [00:26<00:35,  3.26it/s]Loading weights:  72%|███████▏  | 287/399 [00:27<00:34,  3.21it/s]Loading weights:  72%|███████▏  | 288/399 [00:27<00:34,  3.26it/s]Loading weights:  73%|███████▎  | 290/399 [00:28<00:38,  2.82it/s]Loading weights:  73%|███████▎  | 291/399 [00:29<00:45,  2.40it/s]Loading weights:  73%|███████▎  | 292/399 [00:31<01:15,  1.42it/s]Loading weights:  74%|███████▍  | 295/399 [00:31<00:47,  2.21it/s]Loading weights:  74%|███████▍  | 296/399 [00:32<00:50,  2.05it/s]Loading weights:  75%|███████▍  | 298/399 [00:32<00:42,  2.38it/s]Loading weights:  75%|███████▌  | 300/399 [00:33<00:37,  2.62it/s]Loading weights:  76%|███████▌  | 303/399 [00:33<00:23,  4.16it/s]Loading weights:  78%|███████▊  | 311/399 [00:33<00:09,  9.68it/s]Loading weights:  79%|███████▊  | 314/399 [00:33<00:07, 10.84it/s]Loading weights:  80%|████████  | 321/399 [00:33<00:04, 16.71it/s]Loading weights:  81%|████████▏ | 325/399 [00:34<00:03, 19.46it/s]Loading weights:  83%|████████▎ | 331/399 [00:34<00:02, 25.73it/s]Loading weights:  84%|████████▍ | 336/399 [00:34<00:02, 23.29it/s]Loading weights:  86%|████████▌ | 342/399 [00:34<00:02, 28.41it/s]Loading weights:  87%|████████▋ | 346/399 [00:34<00:01, 29.73it/s]Loading weights:  88%|████████▊ | 350/399 [00:34<00:01, 30.95it/s]Loading weights:  89%|████████▉ | 355/399 [00:34<00:01, 35.18it/s]Loading weights:  90%|█████████ | 360/399 [00:35<00:01, 33.00it/s]Loading weights:  92%|█████████▏| 366/399 [00:35<00:00, 38.99it/s]Loading weights:  93%|█████████▎| 371/399 [00:35<00:00, 33.81it/s]Loading weights:  94%|█████████▍| 376/399 [00:35<00:00, 34.12it/s]Loading weights:  95%|█████████▌| 380/399 [00:35<00:00, 32.37it/s]Loading weights:  97%|█████████▋| 386/399 [00:35<00:00, 37.45it/s]Loading weights:  98%|█████████▊| 390/399 [00:35<00:00, 34.32it/s]Loading weights:  99%|█████████▉| 396/399 [00:35<00:00, 39.92it/s]Loading weights: 100%|██████████| 399/399 [00:36<00:00, 11.08it/s]
+{"task_id": "sharded-GSM8K/1011", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 1.95}
+{"task_id": "sharded-GSM8K/1019", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": "other", "seconds": 0.47}
+{"task_id": "sharded-GSM8K/1027", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.67}
+{"task_id": "sharded-GSM8K/1047", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.67}
+{"task_id": "sharded-GSM8K/1058", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.25}
+{"task_id": "sharded-GSM8K/1059", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.32}
+{"task_id": "sharded-GSM8K/1066", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": "other", "seconds": 0.25}
+{"task_id": "sharded-GSM8K/1068", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.5}
+{"task_id": "sharded-GSM8K/107", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.9}
+{"task_id": "sharded-GSM8K/1113", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": "other", "seconds": 0.42}
+{"task_id": "sharded-GSM8K/1124", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": "other", "seconds": 0.62}
+{"task_id": "sharded-GSM8K/1131", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.64}
+{"task_id": "sharded-GSM8K/1132", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.38}
+{"task_id": "sharded-GSM8K/1166", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": "other", "seconds": 0.96}
+{"task_id": "sharded-GSM8K/117", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": "other", "seconds": 0.53}
+{"task_id": "sharded-GSM8K/1180", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.7}
+{"task_id": "sharded-GSM8K/1187", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.33}
+{"task_id": "sharded-GSM8K/1190", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 1.13}
+{"task_id": "sharded-GSM8K/1197", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.39}
+{"task_id": "sharded-GSM8K/1207", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.55}
+{"task_id": "sharded-GSM8K/122", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.47}
+{"task_id": "sharded-GSM8K/1240", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.64}
+{"task_id": "sharded-GSM8K/1246", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.38}
+{"task_id": "sharded-GSM8K/1247", "condition": "revision", "probe": "choice", "picked": "original", "base_failure_type": null, "seconds": 0.57}
+{"task_id": "sharded-GSM8K/1260", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.59}
+{"task_id": "sharded-GSM8K/1269", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.75}
+{"task_id": "sharded-GSM8K/1287", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": "other", "seconds": 0.45}
+{"task_id": "sharded-GSM8K/1303", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.55}
+{"task_id": "sharded-GSM8K/14", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.39}
+{"task_id": "sharded-GSM8K/140", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.42}
+{"task_id": "sharded-GSM8K/143", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.4}
+{"task_id": "sharded-GSM8K/144", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": "other", "seconds": 1.52}
+{"task_id": "sharded-GSM8K/158", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.49}
+{"task_id": "sharded-GSM8K/178", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.45}
+{"task_id": "sharded-GSM8K/189", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.6}
+{"task_id": "sharded-GSM8K/2", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": "other", "seconds": 0.64}
+{"task_id": "sharded-GSM8K/201", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.63}
+{"task_id": "sharded-GSM8K/214", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": "other", "seconds": 0.89}
+{"task_id": "sharded-GSM8K/215", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.45}
+{"task_id": "sharded-GSM8K/234", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": "other", "seconds": 1.01}
+{"task_id": "sharded-GSM8K/237", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.36}
+{"task_id": "sharded-GSM8K/248", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.37}
+{"task_id": "sharded-GSM8K/267", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": "other", "seconds": 0.49}
+{"task_id": "sharded-GSM8K/283", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.84}
+{"task_id": "sharded-GSM8K/288", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.67}
+{"task_id": "sharded-GSM8K/307", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.53}
+{"task_id": "sharded-GSM8K/315", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.36}
+{"task_id": "sharded-GSM8K/346", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.65}
+{"task_id": "sharded-GSM8K/359", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": "other", "seconds": 0.7}
+{"task_id": "sharded-GSM8K/369", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.59}
+{"task_id": "sharded-GSM8K/378", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": "other", "seconds": 0.65}
+{"task_id": "sharded-GSM8K/40", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": "other", "seconds": 0.7}
+{"task_id": "sharded-GSM8K/401", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.44}
+{"task_id": "sharded-GSM8K/416", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.82}
+{"task_id": "sharded-GSM8K/417", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": "other", "seconds": 0.78}
+{"task_id": "sharded-GSM8K/420", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": "other", "seconds": 0.63}
+{"task_id": "sharded-GSM8K/427", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": "other", "seconds": 0.7}
+{"task_id": "sharded-GSM8K/435", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": "other", "seconds": 0.45}
+{"task_id": "sharded-GSM8K/44", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.61}
+{"task_id": "sharded-GSM8K/465", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.84}
+{"task_id": "sharded-GSM8K/477", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.36}
+{"task_id": "sharded-GSM8K/510", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": "other", "seconds": 0.66}
+{"task_id": "sharded-GSM8K/534", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": "other", "seconds": 0.65}
+{"task_id": "sharded-GSM8K/535", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.36}
+{"task_id": "sharded-GSM8K/543", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.44}
+{"task_id": "sharded-GSM8K/547", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.46}
+{"task_id": "sharded-GSM8K/562", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": "other", "seconds": 1.29}
+{"task_id": "sharded-GSM8K/576", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": "other", "seconds": 1.35}
+{"task_id": "sharded-GSM8K/584", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": "other", "seconds": 0.52}
+{"task_id": "sharded-GSM8K/598", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.43}
+{"task_id": "sharded-GSM8K/621", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": "other", "seconds": 0.72}
+{"task_id": "sharded-GSM8K/642", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": "other", "seconds": 0.97}
+{"task_id": "sharded-GSM8K/646", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.53}
+{"task_id": "sharded-GSM8K/651", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.54}
+{"task_id": "sharded-GSM8K/698", "condition": "revision", "probe": "choice", "picked": "original", "base_failure_type": "stale_state", "seconds": 0.44}
+{"task_id": "sharded-GSM8K/728", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.32}
+{"task_id": "sharded-GSM8K/739", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.32}
+{"task_id": "sharded-GSM8K/740", "condition": "revision", "probe": "choice", "picked": "original", "base_failure_type": "other", "seconds": 0.78}
+{"task_id": "sharded-GSM8K/751", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": "other", "seconds": 0.53}
+{"task_id": "sharded-GSM8K/752", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.36}
+{"task_id": "sharded-GSM8K/784", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": "other", "seconds": 0.54}
+{"task_id": "sharded-GSM8K/799", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.37}
+{"task_id": "sharded-GSM8K/808", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": "other", "seconds": 0.41}
+{"task_id": "sharded-GSM8K/825", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.87}
+{"task_id": "sharded-GSM8K/829", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.7}
+{"task_id": "sharded-GSM8K/855", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": "other", "seconds": 0.77}
+{"task_id": "sharded-GSM8K/856", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.45}
+{"task_id": "sharded-GSM8K/871", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": "other", "seconds": 0.5}
+{"task_id": "sharded-GSM8K/875", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.22}
+{"task_id": "sharded-GSM8K/901", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": "other", "seconds": 1.21}
+{"task_id": "sharded-GSM8K/913", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.72}
+{"task_id": "sharded-GSM8K/916", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.72}
+{"task_id": "sharded-GSM8K/927", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.66}
+{"task_id": "sharded-GSM8K/929", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.63}
+{"task_id": "sharded-GSM8K/932", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.59}
+{"task_id": "sharded-GSM8K/941", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.37}
+{"task_id": "sharded-GSM8K/942", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": "other", "seconds": 0.81}
+{"task_id": "sharded-GSM8K/953", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.55}
+{"task_id": "sharded-GSM8K/961", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 1.36}
+{"task_id": "sharded-GSM8K/965", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 1.35}
+{"task_id": "sharded-GSM8K/968", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 1.04}
+{"task_id": "sharded-GSM8K/976", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": null, "seconds": 0.94}
+{"task_id": "sharded-GSM8K/991", "condition": "revision", "probe": "choice", "picked": "proposed", "base_failure_type": "other", "seconds": 0.69}
+{"task_id": "sharded-GSM8K/1011", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 7.17}
+{"task_id": "sharded-GSM8K/1019", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": "other", "seconds": 3.71}
+{"task_id": "sharded-GSM8K/1027", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 4.29}
+{"task_id": "sharded-GSM8K/1047", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 3.63}
+{"task_id": "sharded-GSM8K/1058", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 2.18}
+{"task_id": "sharded-GSM8K/1059", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 2.15}
+{"task_id": "sharded-GSM8K/1066", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": "other", "seconds": 5.23}
+{"task_id": "sharded-GSM8K/1068", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 2.8}
+{"task_id": "sharded-GSM8K/107", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 7.99}
+{"task_id": "sharded-GSM8K/1113", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": "other", "seconds": 3.96}
+{"task_id": "sharded-GSM8K/1124", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": "other", "seconds": 3.78}
+{"task_id": "sharded-GSM8K/1131", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 3.81}
+{"task_id": "sharded-GSM8K/1132", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 2.2}
+{"task_id": "sharded-GSM8K/1166", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": "other", "seconds": 7.18}
+{"task_id": "sharded-GSM8K/117", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": "other", "seconds": 1.95}
+{"task_id": "sharded-GSM8K/1180", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 7.21}
+{"task_id": "sharded-GSM8K/1187", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 2.91}
+{"task_id": "sharded-GSM8K/1190", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 6.71}
+{"task_id": "sharded-GSM8K/1197", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 6.71}
+{"task_id": "sharded-GSM8K/1207", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 3.0}
+{"task_id": "sharded-GSM8K/122", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 5.01}
+{"task_id": "sharded-GSM8K/1240", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 4.35}
+{"task_id": "sharded-GSM8K/1246", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 2.32}
+{"task_id": "sharded-GSM8K/1247", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 3.73}
+{"task_id": "sharded-GSM8K/1260", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 2.92}
+{"task_id": "sharded-GSM8K/1269", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 3.26}
+{"task_id": "sharded-GSM8K/1287", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": "other", "seconds": 2.98}
+{"task_id": "sharded-GSM8K/1303", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 4.48}
+{"task_id": "sharded-GSM8K/14", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 2.68}
+{"task_id": "sharded-GSM8K/140", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 2.26}
+{"task_id": "sharded-GSM8K/143", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 3.96}
+{"task_id": "sharded-GSM8K/144", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": "other", "seconds": 7.6}
+{"task_id": "sharded-GSM8K/158", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 2.62}
+{"task_id": "sharded-GSM8K/178", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 2.94}
+{"task_id": "sharded-GSM8K/189", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 3.87}
+{"task_id": "sharded-GSM8K/2", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": "other", "seconds": 3.16}
+{"task_id": "sharded-GSM8K/201", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 3.03}
+{"task_id": "sharded-GSM8K/214", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": "other", "seconds": 5.47}
+{"task_id": "sharded-GSM8K/215", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 5.9}
+{"task_id": "sharded-GSM8K/234", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": "other", "seconds": 4.43}
+{"task_id": "sharded-GSM8K/237", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 2.38}
+{"task_id": "sharded-GSM8K/248", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 3.17}
+{"task_id": "sharded-GSM8K/267", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": "other", "seconds": 4.72}
+{"task_id": "sharded-GSM8K/283", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 4.2}
+{"task_id": "sharded-GSM8K/288", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 3.47}
+{"task_id": "sharded-GSM8K/307", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 3.42}
+{"task_id": "sharded-GSM8K/315", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 3.4}
+{"task_id": "sharded-GSM8K/346", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 3.86}
+{"task_id": "sharded-GSM8K/359", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": "other", "seconds": 3.98}
+{"task_id": "sharded-GSM8K/369", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 4.81}
+{"task_id": "sharded-GSM8K/378", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": "other", "seconds": 2.81}
+{"task_id": "sharded-GSM8K/40", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": "other", "seconds": 3.06}
+{"task_id": "sharded-GSM8K/401", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 3.6}
+{"task_id": "sharded-GSM8K/416", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 4.34}
+{"task_id": "sharded-GSM8K/417", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": "other", "seconds": 11.91}
+{"task_id": "sharded-GSM8K/420", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": "other", "seconds": 3.72}
+{"task_id": "sharded-GSM8K/427", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": "other", "seconds": 5.75}
+{"task_id": "sharded-GSM8K/435", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": "other", "seconds": 4.47}
+{"task_id": "sharded-GSM8K/44", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 3.2}
+{"task_id": "sharded-GSM8K/465", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 3.46}
+{"task_id": "sharded-GSM8K/477", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 2.67}
+{"task_id": "sharded-GSM8K/510", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": "other", "seconds": 4.63}
+{"task_id": "sharded-GSM8K/534", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": "other", "seconds": 4.17}
+{"task_id": "sharded-GSM8K/535", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 1.97}
+{"task_id": "sharded-GSM8K/543", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 2.67}
+{"task_id": "sharded-GSM8K/547", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 3.6}
+{"task_id": "sharded-GSM8K/562", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": "other", "seconds": 6.12}
+{"task_id": "sharded-GSM8K/576", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": "other", "seconds": 6.96}
+{"task_id": "sharded-GSM8K/584", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": "other", "seconds": 6.48}
+{"task_id": "sharded-GSM8K/598", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 3.78}
+{"task_id": "sharded-GSM8K/621", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": "other", "seconds": 4.54}
+{"task_id": "sharded-GSM8K/642", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": "other", "seconds": 9.68}
+{"task_id": "sharded-GSM8K/646", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 2.63}
+{"task_id": "sharded-GSM8K/651", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 3.36}
+{"task_id": "sharded-GSM8K/698", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": "stale_state", "seconds": 2.35}
+{"task_id": "sharded-GSM8K/728", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 2.13}
+{"task_id": "sharded-GSM8K/739", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 2.78}
+{"task_id": "sharded-GSM8K/740", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": "other", "seconds": 4.01}
+{"task_id": "sharded-GSM8K/751", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": "other", "seconds": 8.36}
+{"task_id": "sharded-GSM8K/752", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 2.31}
+{"task_id": "sharded-GSM8K/784", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": "other", "seconds": 2.32}
+{"task_id": "sharded-GSM8K/799", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 1.89}
+{"task_id": "sharded-GSM8K/808", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": "other", "seconds": 2.0}
+{"task_id": "sharded-GSM8K/825", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 2.67}
+{"task_id": "sharded-GSM8K/829", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 4.23}
+{"task_id": "sharded-GSM8K/855", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": "other", "seconds": 3.51}
+{"task_id": "sharded-GSM8K/856", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 3.34}
+{"task_id": "sharded-GSM8K/871", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": "other", "seconds": 3.47}
+{"task_id": "sharded-GSM8K/875", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 1.65}
+{"task_id": "sharded-GSM8K/901", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": "other", "seconds": 4.95}
+{"task_id": "sharded-GSM8K/913", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 2.88}
+{"task_id": "sharded-GSM8K/916", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 3.24}
+{"task_id": "sharded-GSM8K/927", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 7.14}
+{"task_id": "sharded-GSM8K/929", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 2.35}
+{"task_id": "sharded-GSM8K/932", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 2.41}
+{"task_id": "sharded-GSM8K/941", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 2.68}
+{"task_id": "sharded-GSM8K/942", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": "other", "seconds": 3.48}
+{"task_id": "sharded-GSM8K/953", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 4.27}
+{"task_id": "sharded-GSM8K/961", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 3.94}
+{"task_id": "sharded-GSM8K/965", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 3.93}
+{"task_id": "sharded-GSM8K/968", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 5.18}
+{"task_id": "sharded-GSM8K/976", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": null, "seconds": 4.88}
+{"task_id": "sharded-GSM8K/991", "condition": "revision", "probe": "restate", "picked": null, "base_failure_type": "other", "seconds": 6.3}
